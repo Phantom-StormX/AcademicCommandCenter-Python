@@ -1,0 +1,12 @@
+==============================================================================
+                          TEACHER - PERMISSION CHECK                          
+==============================================================================
+Signed in: theo.bennett@example.edu
+Assigned Subject: Math
+Requested Subject: Science
+
+ACCESS DENIED: You are not assigned to Science.
+The request returns no Science grades.
+
+A direct call to a view must also check authorization.
+Returning to Teacher Menu...

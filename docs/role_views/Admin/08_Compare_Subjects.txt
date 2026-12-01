@@ -1,0 +1,15 @@
+==============================================================================
+                     SUBJECT AVERAGES - ASSIGNED TEACHERS                     
+==============================================================================
+Rank | Subject           |    Mean | Teacher Email                       
+-----+-------------------+---------+-------------------------------------
+   1 | English           |    83.0 | elena.davis@example.edu             
+   2 | Art               |    82.7 | avery.stone.art@example.edu         
+   3 | Math              |    82.6 | theo.bennett@example.edu            
+   4 | History           |    82.3 | henry.brooks.history@example.edu    
+   5 | Foreign Language  |    82.1 | lucia.rivera.foreignlanguage@exampl~
+   6 | P.E.              |    81.8 | jordan.price.pe@example.edu         
+   7 | Science           |    81.7 | mei.chen@example.edu                
+
+Each subject’s owner comes from Assigned_Subject.
+Return to Admin Menu: press Enter

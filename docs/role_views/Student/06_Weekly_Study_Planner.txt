@@ -1,0 +1,20 @@
+==============================================================================
+                             WEEKLY STUDY PLANNER                             
+==============================================================================
+Student: David Williams
+Available study hours (0-20): 10
+
+Subject              |     Gap | Study Hours
+---------------------+---------+------------
+Foreign Language     |    10.0 |           2
+Math                 |    10.0 |           2
+P.E.                 |    10.0 |           2
+English              |    10.0 |           1
+Art                  |    10.0 |           1
+Science              |    10.0 |           1
+History              |    10.0 |           1
+
+Total Assigned: 10 of 10 hours
+Top Priority: Foreign Language
+Tie rule: lower current average first.
+Return to Student Menu: press Enter

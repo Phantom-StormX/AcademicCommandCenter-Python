@@ -1,0 +1,18 @@
+==============================================================================
+                          ADVISEE - COURSE AVERAGES                           
+==============================================================================
+Advisor: Amara Okafor
+Student: Adrian Edwards | Grade 9
+
+Subject             |   Average |    Target |    Gap
+--------------------+-----------+-----------+-------
+Math                |      92.4 |     100.0 |    7.6
+Science             |      83.9 |      93.9 |   10.0
+Foreign Language    |      92.6 |     100.0 |    7.4
+History             |      79.9 |      89.9 |   10.0
+English             |      82.7 |      92.7 |   10.0
+Art                 |      89.9 |      99.9 |   10.0
+P.E.                |      95.0 |     100.0 |    5.0
+
+Overall Average: 88.0
+Return to Advisor Menu: press Enter

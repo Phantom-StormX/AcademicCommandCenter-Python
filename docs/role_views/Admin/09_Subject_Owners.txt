@@ -1,0 +1,17 @@
+==============================================================================
+                         SUBJECT OWNERS - SCHOOLWIDE                          
+==============================================================================
+Subject              | Teacher Name         | Access_Levels     
+---------------------+----------------------+-------------------
+Math                 | Theo Bennett         | teacher; advisor  
+Science              | Mei Chen             | teacher; advisor  
+Foreign Language     | Lucia Rivera         | teacher           
+History              | Henry Brooks         | teacher           
+English              | Elena Davis          | teacher; advisor  
+Art                  | Avery Stone          | teacher           
+P.E.                 | Jordan Price         | teacher           
+
+Subjects: 7 | Subject Teachers: 7
+No two teacher-enabled accounts own the same subject.
+Only an authorized admin may review this table.
+Return to Admin Menu: press Enter

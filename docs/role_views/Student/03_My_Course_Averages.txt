@@ -1,0 +1,18 @@
+==============================================================================
+                              MY COURSE AVERAGES                              
+==============================================================================
+Student: David Williams
+
+Subject              |   Average | Letter 
+---------------------+-----------+--------
+Math                 |      74.9 | C      
+Science              |      78.0 | C      
+Foreign Language     |      70.0 | C      
+History              |      78.6 | C      
+English              |      76.0 | C      
+Art                  |      77.9 | C      
+P.E.                 |      75.3 | C      
+
+Overall Average: 75.8 (C)
+Course Average = Mean of S1 through S7.
+Return to Student Menu: press Enter

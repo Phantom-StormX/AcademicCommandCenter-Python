@@ -1,0 +1,17 @@
+==============================================================================
+                        SCHOOLWIDE SUBJECT PERFORMANCE                        
+==============================================================================
+Students: 100
+
+Subject              |     Mean |  Below 70
+---------------------+----------+----------
+Math                 |     82.6 |        16
+Science              |     81.7 |        15
+Foreign Language     |     82.1 |        11
+History              |     82.3 |        11
+English              |     83.0 |         7
+Art                  |     82.7 |         9
+P.E.                 |     81.8 |        12
+
+Schoolwide Overall Mean: 82.3
+Return to Admin Menu: press Enter

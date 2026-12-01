@@ -1,0 +1,22 @@
+==============================================================================
+                          ADVISORY GROUP PERFORMANCE                          
+==============================================================================
+Advisor Accounts: 12 | Students: 100
+
+Advisor                  | Students | Group Mean
+-------------------------+----------+-----------
+Isabel Alvarez           |        8 |       79.7
+Theo Bennett             |        8 |       83.5
+Mei Chen                 |        9 |       85.8
+Elena Davis              |        8 |       80.1
+Noah Foster              |        8 |       75.9
+Priya Gupta              |        8 |       83.2
+Caleb Jenkins            |        9 |       84.5
+Katarzyna Kowalski       |        8 |       81.4
+Amara Okafor             |        8 |       83.7
+Simone Patel             |        9 |       81.1
+Rafael Silva             |        8 |       81.6
+Elliot Vance             |        9 |       86.2
+
+Each student belongs to exactly one advisor.
+Return to Admin Menu: press Enter

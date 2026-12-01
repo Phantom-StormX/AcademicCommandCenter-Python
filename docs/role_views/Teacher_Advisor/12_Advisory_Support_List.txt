@@ -1,0 +1,20 @@
+==============================================================================
+                      ADVISEES - COURSE AVERAGE BELOW 75                      
+==============================================================================
+Advisor: Amara Okafor | Threshold: 75
+
+Student                 | Subject           |  Average
+------------------------+-------------------+---------
+Ruby Sanders            | Math              |     62.3
+Ruby Sanders            | History           |     63.7
+Ruby Sanders            | English           |     68.0
+Ruby Sanders            | Science           |     70.4
+James Morales           | History           |     70.6
+James Morales           | Foreign Language  |     72.3
+Ruby Sanders            | P.E.              |     73.1
+James Morales           | Art               |     73.7
+James Morales           | Science           |     74.9
+
+Low-Subject Records: 9
+Distinct Advisees Flagged: 2
+Return to Advisor Menu: press Enter

@@ -1,0 +1,20 @@
+==============================================================================
+                         MATH - STUDENT SCORE DETAIL                          
+==============================================================================
+Teacher: Theo Bennett
+Student Email: david.williams@example.edu
+Student: David Williams | Grade Level: 9
+
+Assessment   |   Math
+-------------+-------
+S1           |     80
+S2           |     70
+S3           |     73
+S4           |     81
+S5           |     78
+S6           |     71
+S7           |     71
+
+Math Average: 74.9
+No Science, English, History, or other subject values shown.
+Return to Menu: press Enter

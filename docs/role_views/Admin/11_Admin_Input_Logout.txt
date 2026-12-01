@@ -1,0 +1,11 @@
+==============================================================================
+                        ADMIN - INVALID INPUT & LOGOUT                        
+==============================================================================
+Select option (1-10): wrong
+ERROR: Please enter a number 1-10.
+Select option (1-10): 15
+ERROR: No such option.
+Select option (1-10): 10
+
+Successfully logged out; session cleared.
+Returning to login screen...

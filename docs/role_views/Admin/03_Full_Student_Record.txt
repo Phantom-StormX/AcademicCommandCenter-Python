@@ -1,0 +1,20 @@
+==============================================================================
+                           COMPLETE STUDENT RECORD                            
+==============================================================================
+Name: David Williams | Grade Level: 9
+Email: david.williams@example.edu
+Advisor: Isabel Alvarez
+
+Subject            |  S1 |  S2 |  S3 |  S4 |  S5 |  S6 |  S7 |    Avg
+-------------------+-----+-----+-----+-----+-----+-----+-----+-------
+Math               |  80 |  70 |  73 |  81 |  78 |  71 |  71 |   74.9
+Science            |  79 |  78 |  81 |  83 |  81 |  70 |  74 |   78.0
+Foreign Language   |  68 |  76 |  66 |  73 |  73 |  66 |  68 |   70.0
+History            |  74 |  80 |  75 |  74 |  83 |  75 |  89 |   78.6
+English            |  74 |  81 |  72 |  70 |  81 |  73 |  81 |   76.0
+Art                |  75 |  72 |  72 |  82 |  80 |  82 |  82 |   77.9
+P.E.               |  71 |  73 |  71 |  82 |  80 |  73 |  77 |   75.3
+
+Overall Average: 75.8
+Academic record contains no password or teacher columns.
+Return to Admin Menu: press Enter

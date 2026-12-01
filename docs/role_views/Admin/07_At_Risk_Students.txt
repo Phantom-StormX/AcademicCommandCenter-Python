@@ -1,0 +1,21 @@
+==============================================================================
+                         ACADEMIC SUPPORT - BELOW 70                          
+==============================================================================
+Course Average < 70
+
+Student                | Subject              |  Average
+-----------------------+----------------------+---------
+Levi Perry             | Art                  |     58.1
+Josiah Henderson       | English              |     59.4
+Levi Perry             | Foreign Language     |     59.4
+Levi Perry             | Science              |     59.7
+Anthony Coleman        | P.E.                 |     60.1
+Josiah Henderson       | Art                  |     60.3
+Ethan Murphy           | P.E.                 |     60.7
+Anthony Coleman        | Science              |     61.0
+Sarah Griffin          | Art                  |     61.0
+Jasmine Baker          | History              |     61.3
+
+Distinct Students Flagged: 30
+Low-Subject Records: 81
+Return to Admin Menu: press Enter

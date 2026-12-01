@@ -1,0 +1,21 @@
+==============================================================================
+                       MATH - SCHOOLWIDE STUDENT ROSTER                       
+==============================================================================
+Subject Owner: Theo Bennett
+Assigned Subject: Math | Students: 100
+Page 1 of 10
+
+Student                  |  Grade Level |  Math Avg
+-------------------------+--------------+----------
+Scarlett Allen           |           10 |      87.0
+Kaitlyn Armstrong        |            9 |      89.0
+Isaac Bailey             |           12 |      91.7
+Jasmine Baker            |            9 |      63.7
+Layla Barnes             |            9 |      81.7
+Addison Bell             |           12 |      90.3
+Aaron Brooks             |            9 |      75.1
+Ava Brooks               |           11 |      99.9
+Daniel Brown             |            9 |      88.0
+Leo Bryant               |           12 |      91.1
+
+Next (N) | Previous (P) | Back (B): _

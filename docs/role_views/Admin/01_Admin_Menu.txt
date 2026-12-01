@@ -1,0 +1,18 @@
+==============================================================================
+                       ACADEMIC COMMAND CENTER - ADMIN                        
+==============================================================================
+Email: admin01@example.edu
+Access Level: admin
+
+1. View All Students
+2. View One Student's Complete Record
+3. Grade-Level Overview
+4. Schoolwide Subject Performance
+5. Advisor Group Performance
+6. Students With Course Average Below 70
+7. Compare Subjects and Assigned Teachers
+8. View Schoolwide Subject Owners
+9. Change My Password
+10. Logout
+
+Select an option (1-10): _

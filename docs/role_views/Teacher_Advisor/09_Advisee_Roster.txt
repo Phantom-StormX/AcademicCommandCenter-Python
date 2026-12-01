@@ -1,0 +1,18 @@
+==============================================================================
+                              MY ADVISEE ROSTER                               
+==============================================================================
+Advisor: Amara Okafor | Students: 8
+
+Student                  |   Grade | Overall Avg
+-------------------------+---------+------------
+Adrian Edwards           |       9 |        88.0
+Evelyn Evans             |      11 |        90.3
+William Gutierrez        |      10 |        89.4
+Wyatt Kim                |       9 |        82.1
+James Morales            |      11 |        74.3
+Ruby Sanders             |       9 |        70.7
+Hudson Torres            |      11 |        81.6
+Michael Wilson           |       9 |        92.8
+
+Records filtered by Advisor Email.
+Return to Advisor Menu: press Enter

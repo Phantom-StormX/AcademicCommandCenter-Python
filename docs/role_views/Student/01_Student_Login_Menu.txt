@@ -1,0 +1,17 @@
+==============================================================================
+                      ACADEMIC COMMAND CENTER - STUDENT                       
+==============================================================================
+Email: david.williams@example.edu
+Password: ********
+Welcome, David Williams | Grade Level: 9
+
+1. View My Profile
+2. View My Course Averages
+3. View My Seven Subject Scores
+4. View My Academic Goals
+5. Generate Study Plan
+6. View Performance Summary
+7. Change My Password
+8. Logout
+
+Select an option (1-8): _

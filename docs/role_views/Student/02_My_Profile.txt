@@ -1,0 +1,10 @@
+==============================================================================
+                                  MY PROFILE                                  
+==============================================================================
+Name:        David Williams
+Email:       david.williams@example.edu
+Grade Level: 9
+Advisor:     Isabel Alvarez
+Advisor ID:  isabel.alvarez@example.edu
+
+Return to Student Menu: press Enter

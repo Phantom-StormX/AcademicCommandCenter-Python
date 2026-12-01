@@ -1,0 +1,17 @@
+==============================================================================
+                      ACADEMIC COMMAND CENTER - TEACHER                       
+==============================================================================
+Email: theo.bennett@example.edu
+Account Roles: teacher; advisor
+Assigned Subject: Math (from credentials CSV)
+
+1. View Math Student Roster (100 students)
+2. View Math Schoolwide Gradebook
+3. View One Student's Math Assessment Scores
+4. View Math Performance Summary
+5. Students Below Math Threshold
+6. Change My Password
+7. Switch to Advisor Dashboard
+8. Logout
+
+Select an option (1-8): _

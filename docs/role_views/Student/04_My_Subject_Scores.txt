@@ -1,0 +1,19 @@
+==============================================================================
+                              MY SUBJECT SCORES                               
+==============================================================================
+Choose a subject: Math
+Student: David Williams
+
+Assessment   |   Score
+-------------+--------
+S1           |      80
+S2           |      70
+S3           |      73
+S4           |      81
+S5           |      78
+S6           |      71
+S7           |      71
+
+Math Average: 74.9
+Invalid subject? Show a friendly error; do not crash.
+Return to Student Menu: press Enter

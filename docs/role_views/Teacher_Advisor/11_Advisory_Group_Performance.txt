@@ -1,0 +1,17 @@
+==============================================================================
+                        MY ADVISORY GROUP PERFORMANCE                         
+==============================================================================
+Advisor: Amara Okafor
+Assigned Students: 8
+Group Overall Mean: 83.7
+
+Grade Level  |  Students
+-------------+----------
+9            |         4
+10           |         1
+11           |         3
+12           |         0
+
+Advisees with any course average below 70:
+1
+Return to Advisor Menu: press Enter

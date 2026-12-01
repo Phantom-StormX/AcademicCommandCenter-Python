@@ -1,0 +1,20 @@
+==============================================================================
+                       MATH - STUDENTS NEEDING SUPPORT                        
+==============================================================================
+Enter threshold (0-100): 75
+Include Math average below 75:
+
+Student                |    Grade |  Math Avg
+-----------------------+----------+----------
+Ellie Ross             |        9 |      61.3
+Gabriel Ramirez        |       11 |      62.3
+Ruby Sanders           |        9 |      62.3
+Sarah Griffin          |       10 |      63.1
+Jasmine Baker          |        9 |      63.7
+Anthony Coleman        |       10 |      63.7
+Thomas Harrison        |       12 |      64.1
+Ethan Murphy           |       11 |      64.4
+Julian Richardson      |       10 |      66.0
+
+Matching Students: 22
+Back to Menu: press Enter

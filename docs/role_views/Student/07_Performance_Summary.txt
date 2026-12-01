@@ -1,0 +1,12 @@
+==============================================================================
+                            MY PERFORMANCE SUMMARY                            
+==============================================================================
+Student: David Williams
+Overall Average: 75.8 (C)
+Highest Subject: History (78.6)
+Lowest Subject:  Foreign Language (70.0)
+Courses Below 70: 0
+Courses Meeting Target: 0
+
+This is a snapshot, not a time-series progress chart.
+Return to Student Menu: press Enter

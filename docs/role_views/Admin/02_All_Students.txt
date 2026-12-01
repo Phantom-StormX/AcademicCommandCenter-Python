@@ -1,0 +1,18 @@
+==============================================================================
+                           ALL STUDENTS - DIRECTORY                           
+==============================================================================
+Students: 100 | Page 1 of 10
+
+Student               | Grade | Advisor Email                 | Overall
+----------------------+-------+-------------------------------+--------
+Scarlett Allen        |    10 | elliot.vance@example.edu      |    87.7
+Kaitlyn Armstrong     |     9 | simone.patel@example.edu      |    88.8
+Isaac Bailey          |    12 | mei.chen@example.edu          |    83.4
+Jasmine Baker         |     9 | isabel.alvarez@example.edu    |    67.8
+Layla Barnes          |     9 | priya.gupta@example.edu       |    70.5
+Addison Bell          |    12 | elena.davis@example.edu       |    87.7
+Aaron Brooks          |     9 | isabel.alvarez@example.edu    |    74.1
+Ava Brooks            |    11 | mei.chen@example.edu          |    96.2
+Daniel Brown          |     9 | caleb.jenkins@example.edu     |    84.8
+
+Next (N) | Previous (P) | Back (B): _

@@ -1,0 +1,15 @@
+==============================================================================
+                        ACCOUNT WITH TWO ACCESS LEVELS                        
+==============================================================================
+Account: mei.chen@example.edu
+Role(s): teacher; advisor
+Assigned Subject: Science
+Own Advisees: 9
+
+Choose authorized workspace:
+1. Teacher - Science (100 students, Science scores only)
+2. Advisor - My assigned students (all subjects)
+3. Change My Password
+4. Logout
+
+Choice: _

@@ -1,0 +1,21 @@
+==============================================================================
+                      ACADEMIC COMMAND CENTER - LOGIN
+==============================================================================
+
+Email: theo.bennett@example.edu
+Password: ********
+
+Login successful.
+Welcome, Theo Bennett!
+Access_Levels: teacher; advisor
+Assigned_Subject: Math
+
+1. Teacher Workspace - Math (100 students / Math only)
+2. Advisor Workspace - Only my assigned advisees
+3. Change My Password
+4. Logout
+
+Choose a role/option: _
+
+The user does not choose an account role; their credentials determine it.
+This same login function serves students, teachers, advisors, and admins.

@@ -1,0 +1,11 @@
+==============================================================================
+                         STUDENT - INVALID MENU INPUT                         
+==============================================================================
+Select an option (1-8): banana
+ERROR: Enter a whole number 1 through 8.
+Select an option (1-8): 15
+ERROR: This option does not exist.
+Select an option (1-8): 8
+
+Logged out. Current session cleared.
+Returning to login screen...

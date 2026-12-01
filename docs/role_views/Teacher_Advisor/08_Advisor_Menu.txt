@@ -1,0 +1,15 @@
+==============================================================================
+                      ACADEMIC COMMAND CENTER - ADVISOR                       
+==============================================================================
+Email: amara.okafor@example.edu
+Access_Levels: advisor
+Assigned Advisees: 8
+
+1. My Advisee Roster
+2. One Advisee's Course Averages
+3. Advisory Group Performance
+4. Advisees Needing Academic Support
+5. Change My Password
+6. Logout
+
+Select an option (1-6): _

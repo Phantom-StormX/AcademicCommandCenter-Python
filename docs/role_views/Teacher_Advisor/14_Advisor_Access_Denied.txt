@@ -1,0 +1,10 @@
+==============================================================================
+                          ADVISOR - PERMISSION CHECK                          
+==============================================================================
+Signed in: amara.okafor@example.edu
+Requested Student: david.williams@example.edu
+Student Advisor Email: isabel.alvarez@example.edu
+
+ACCESS DENIED: Student is assigned to another advisor.
+No course averages returned.
+Returning to Advisor Menu...
