@@ -13,6 +13,7 @@ READ and WRITE only your copies inside working_data/.
 import utilities
 
 
+
 def main():
     # TODO: Load the working CSVs. DONE BY IZZY
     # TODO: Authenticate users and route to their authorized workspace.
@@ -20,8 +21,6 @@ def main():
     # TODO: Implement calculations, exception handling, and password persistence.
 
     utilities.show_login_screen()
-
-    pass
 
 
 if __name__ == "__main__":
