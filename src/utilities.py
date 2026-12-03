@@ -49,6 +49,9 @@ def show_login_screen():
 ''')
     username = input('Email:')
     password = input('Password: ')
+    print(username)
+    print(password)
+    return username, password
 
 
 def show_change_password_screen(account_email, role_label):
