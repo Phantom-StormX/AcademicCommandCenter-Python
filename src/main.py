@@ -1,27 +1,28 @@
-# / is the root of the current drive
-# ./ is the current directory
-# ../ is the parent of the current directory
-# EX: current directory is source, parent would be academic command center
-import csv
+"""Academic Command Center — Python final project starter.
 
-school_sample_data_creds = {}  # empty dictionary
-school_sample_data_100 = {}
-# THIS IS FOR THE DATA CREDENTIALS
-with open("../working_data/School_Sample_Data_Credentials.csv", newline="") as f:
-    for row in csv.DictReader(f):  # goes through the rows in the csv file
-        for column, value in row.items():  # goes through the columns And rows, takes the values
-            school_sample_data_creds.setdefault(column, []).append(value)
-            # ".setdefault" method returns the value of the item with the specified key
-            # inside is keyname, then value
+This is intentionally NOT a finished application. Write your own functions,
+menus, authentication, calculations, and input/output here.
 
-# if you want to find a specific key in the dictionary, this is an example:
-# print(school_sample_data["Email"][0])
-# prints out david.williams@example.edu
-# print(school_sample_data["First_Name"][0])
-# prints out David
+Start with these project resources:
+- docs/Project_Requirements.md
+- docs/00_View_Function_Map.csv
+- docs/Data_Dictionary_and_Architecture.md
 
-# THIS IS FOR DATA 100 STUDENTS
-with open("../working_data/School_Sample_Data_100_Students.csv", newline="") as f:
-    for row in csv.DictReader(f):  # goes through the rows in the csv file
-        for column, value in row.items():  # goes through the columns And rows, takes the values
-            school_sample_data_100.setdefault(column, []).append(value)
+READ and WRITE only your copies inside working_data/.
+"""
+import utilities
+
+
+def main():
+    # TODO: Load the working CSVs. DONE BY IZZY
+    # TODO: Authenticate users and route to their authorized workspace.
+    # TODO: Write view functions with names/signatures from the function map.
+    # TODO: Implement calculations, exception handling, and password persistence.
+
+    utilities.show_login_screen()
+
+    pass
+
+
+if __name__ == "__main__":
+    main()
