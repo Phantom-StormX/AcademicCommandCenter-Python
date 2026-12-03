@@ -19,6 +19,7 @@ def school_sample_cred():
                 school_sample_data_creds.setdefault(column, []).append(value)
                 # ".setdefault" method returns the value of the item with the specified key
                 # inside is keyname, then value
+    return school_sample_data_creds
 
     # if you want to find a specific key in the dictionary, this is an example:
     # print(school_sample_data["Email"][0])
@@ -35,6 +36,7 @@ def school_sample_100():
         for row in csv.DictReader(f):  # goes through the rows in the csv file
             for column, value in row.items():  # goes through the columns And rows, takes the values
                 school_sample_data_100.setdefault(column, []).append(value)
+    return school_sample_100()
 
 
 # ===========================

@@ -19,6 +19,7 @@ def main():
     # TODO: Authenticate users and route to their authorized workspace.
     # TODO: Write view functions with names/signatures from the function map.
     # TODO: Implement calculations, exception handling, and password persistence.
+    utilities.school_sample_cred()
     utilities.show_login_screen()
 
 
