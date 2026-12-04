@@ -28,3 +28,6 @@ def main():
     print(dictionary1)
 if __name__ == "__main__":
     main()
+
+
+utilities.show_teacher_menu

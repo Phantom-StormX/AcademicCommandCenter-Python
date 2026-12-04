@@ -111,6 +111,24 @@ def show_student_performance_summary(student_name, summary):
 # ======================
 
 def show_teacher_menu(teacher_name, subject):
+    print("""==============================================================================
+                      ACADEMIC COMMAND CENTER - TEACHER                       
+==============================================================================""")
+    print("Email: " + "username")
+    print() # will print account roles
+    print() # will print teachers subject
+    print("""1. View Math Student Roster (100 students)
+2. View Math Schoolwide Gradebook
+3. View One Student's Math Assessment Scores
+4. View Math Performance Summary
+5. Students Below Math Threshold
+6. Change My Password
+7. Switch to Advisor Dashboard
+8. Logout
+""")
+
+    teacher_menu_choice = input("Select an option(1 - 8): ")
+
     pass
 
 
