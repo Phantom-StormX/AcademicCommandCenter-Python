@@ -14,18 +14,11 @@ def school_sample_cred():
     school_sample_data_creds = {}  # empty dictionary
 
     with open(credentials_file_path, newline="") as f:
-        for row in csv.DictReader(f):  # goes through the rows in the csv file
-            for column, value in row.items():  # goes through the columns And rows, takes the values
-                school_sample_data_creds.setdefault(column, []).append(value)
-                # ".setdefault" method returns the value of the item with the specified key
-                # inside is keyname, then value
+        for row in csv.DictReader(f): # goes through the rows in the csv file
+            email = row["Email"] # assigns dictionary key to emails
+            school_sample_data_creds[email] = row # assigns the value as the rest of the information and shouldddd nest it(makes it into its own separate dictionary)
+            # email is the key, row is the value
     return school_sample_data_creds
-
-    # if you want to find a specific key in the dictionary, this is an example:
-    # print(school_sample_data["Email"][0])
-    # prints out david.williams@example.edu
-    # print(school_sample_data["First_Name"][0])
-    # prints out David
 
 
 # THIS IS FOR DATA 100 STUDENTS
@@ -33,10 +26,11 @@ def school_sample_100():
     school_sample_data_100 = {}
 
     with open(students_file_path, newline="") as f:
-        for row in csv.DictReader(f):  # goes through the rows in the csv file
-            for column, value in row.items():  # goes through the columns And rows, takes the values
-                school_sample_data_100.setdefault(column, []).append(value)
-    return school_sample_100()
+        for row in csv.DictReader(f):
+            email = row["Email"]
+            school_sample_data_100[email] = row
+
+    return school_sample_data_100
 
 
 # ===========================
