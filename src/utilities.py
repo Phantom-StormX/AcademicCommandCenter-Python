@@ -45,8 +45,6 @@ def show_login_screen():
 ''')
     username = input('Email:')
     password = input('Password: ')
-    print(username)
-    print(password)
     return username, password
 
 

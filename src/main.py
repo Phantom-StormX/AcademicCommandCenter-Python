@@ -21,10 +21,11 @@ def main():
     # TODO: Implement calculations, exception handling, and password persistence.
     dictionary1 = utilities.school_sample_cred()
     login,password = utilities.show_login_screen()
-    if login in dictionary1:
-        print(True)
+    if login in dictionary1 and password == dictionary1[login]['Password']:
+        print("Hello!")
     else:
-        print(False)
+        print("Wrong password or email.")
     print(dictionary1)
+
 if __name__ == "__main__":
     main()
