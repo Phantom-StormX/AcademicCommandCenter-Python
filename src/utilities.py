@@ -159,10 +159,18 @@ def show_advisor_menu(advisor_name):
                        ACADEMIC COMMAND CENTER - ADMIN                        
 ==============================================================================""")
     print("Email: " + "username")
-    print()  # will print account roles
-    print()  # will print teachers subject
-    print("""1. View Math Student Roster (100 students)
-    pass
+    print("Access level: Admin")  # will print account roles
+    print("""1. View All Students
+2. View One Student's Complete Record
+3. Grade-Level Overview
+4. Schoolwide Subject Performance
+5. Advisor Group Performance
+6. Students With Course Average Below 70
+7. Compare Subjects and Assigned Teachers
+8. View Schoolwide Subject Owners
+9. Change My Password
+10. Logout""")
+    admin_menu_choice = input("Select an option(1 - 10): ")
 
 
 def show_advisor_roster(advisor_name, advisees):
