@@ -19,11 +19,11 @@ def main():
     # TODO: Authenticate users and route to their authorized workspace.
     # TODO: Write view functions with names/signatures from the function map.
     # TODO: Implement calculations, exception handling, and password persistence.
-    credientials = utilities.school_sample_cred()
+    credentials = utilities.school_sample_cred()
     login,password = utilities.show_login_screen()
     user = None
-    if login in credientials and password == credientials[login]['Password']:
-        user = credientials[login]
+    if login in credentials and password == credentials[login]['Password']:
+        user = credentials[login]
     else:
         print("Wrong password or email.")
 
