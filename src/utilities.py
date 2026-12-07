@@ -155,6 +155,13 @@ def show_teacher_students_below_threshold(subject, threshold, flagged_students):
 # ======================
 
 def show_advisor_menu(advisor_name):
+    print("""==============================================================================
+                       ACADEMIC COMMAND CENTER - ADMIN                        
+==============================================================================""")
+    print("Email: " + "username")
+    print()  # will print account roles
+    print()  # will print teachers subject
+    print("""1. View Math Student Roster (100 students)
     pass
 
 
