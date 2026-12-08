@@ -26,6 +26,7 @@ def main():
         user = credentials[login]
     else:
         print("Wrong password or email.")
+    return utilities.show_advisor_menu()
 
 if __name__ == "__main__":
     main()
