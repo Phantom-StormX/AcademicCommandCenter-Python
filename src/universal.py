@@ -9,15 +9,19 @@ def show_login_screen():
 ~               ACADEMIC COMMAND CENTER - LOGIN                   ~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ''')
-    username = input('Email: ')
-    password = input('Password: ')
-    credentials = utilities.school_sample_cred()
-    if username or password != credentials[password][username]:
-        return "not a valid email or password try again"
-    elif username and password == credentials["Email"]:
-        return "ur in the dictionary"
-    else:
-        return 'invalid in general'
+    while True:
+        username = input('Email: ').strip()
+        password = input('Password: ').strip()
+        credentials = utilities.school_sample_cred()
+        if username in credentials and credentials[username]["Password"] == password:
+            print(f"""Login Successful.
+Welcome, {credentials[username]["First_Name"]}!
+Access levels: {credentials[username]["Access_Levels"]}
+Assigned subject: {credentials[username]["Assigned_Subject"]}
+""")
+        else:
+            print('invalid email or password please try again')
+
 
 
 def show_change_password_screen(account_email, role_label):
@@ -32,9 +36,4 @@ def show_invalid_selection(message):
 
 def show_logout_message(account_name):
     # you will need the account name
-    pass
-
-
-def show_access_denied(reason):
-    # if password is wrong then that's the reason
     pass
