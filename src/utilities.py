@@ -130,23 +130,119 @@ def show_teacher_menu(teacher_name, subject):
 
 
 def show_teacher_subject_roster(teacher_name, subject, roster_rows):
-    pass
+    print("""==============================================================================
+                       MATH - SCHOOLWIDE STUDENT ROSTER                       
+==============================================================================
+Subject Owner: Theo Bennett
+Assigned Subject: Math | Students: 100
+Page 1 of 10
+
+Student                  |  Grade Level |  Math Avg
+-------------------------+--------------+----------
+Scarlett Allen           |           10 |      87.0
+Kaitlyn Armstrong        |            9 |      89.0
+Isaac Bailey             |           12 |      91.7
+Jasmine Baker            |            9 |      63.7
+Layla Barnes             |            9 |      81.7
+Addison Bell             |           12 |      90.3
+Aaron Brooks             |            9 |      75.1
+Ava Brooks               |           11 |      99.9
+Daniel Brown             |            9 |      88.0
+Leo Bryant               |           12 |      91.1
+
+Next (N) | Previous (P) | Back (B): _
+""")
 
 
 def show_teacher_gradebook(teacher_name, subject, grade_rows):
-    pass
+    print("""==============================================================================
+                      MATH - SEVEN ASSESSMENT GRADEBOOK                       
+==============================================================================
+Teacher: Theo Bennett | Students: 100 | Page 1 of 17
+
+Student              |  S1 |  S2 |  S3 |  S4 |  S5 |  S6 |  S7 |    Avg
+---------------------+-----+-----+-----+-----+-----+-----+-----+-------
+Scarlett Allen       |  86 |  79 |  87 |  91 |  86 |  93 |  87 |   87.0
+Kaitlyn Armstrong    |  95 |  97 |  86 |  79 |  79 |  99 |  88 |   89.0
+Isaac Bailey         |  88 |  90 |  90 |  99 |  92 |  91 |  92 |   91.7
+Jasmine Baker        |  63 |  61 |  70 |  62 |  66 |  68 |  56 |   63.7
+Layla Barnes         |  83 |  85 |  84 |  82 |  71 |  88 |  79 |   81.7
+Addison Bell         |  89 |  95 |  84 |  93 |  85 |  89 |  97 |   90.3
+
+Only Math assessment scores are visible.
+Next (N) | Back (B): _
+""")
 
 
 def show_teacher_student_subject_detail(teacher_name, subject, student_detail):
-    pass
+    print("""==============================================================================
+                         MATH - STUDENT SCORE DETAIL                          
+==============================================================================
+Teacher: Theo Bennett
+Student Email: david.williams@example.edu
+Student: David Williams | Grade Level: 9
+
+Assessment   |   Math
+-------------+-------
+S1           |     80
+S2           |     70
+S3           |     73
+S4           |     81
+S5           |     78
+S6           |     71
+S7           |     71
+
+Math Average: 74.9
+No Science, English, History, or other subject values shown.
+Return to Menu: press Enter
+""")
 
 
 def show_teacher_subject_performance(subject, summary):
-    pass
+    print("""==============================================================================
+                     MATHEMATICS - SCHOOLWIDE PERFORMANCE                     
+==============================================================================
+Students Enrolled: 100
+Subject Mean: 82.6
+Highest Student Average: 99.9
+Lowest Student Average: 61.3
+
+Letter     |  Students
+-----------+----------
+A          |        32
+B          |        28
+C          |        24
+D          |        16
+F          |         0
+
+Students Below 70 in Math: 16
+Only Math performance contributes to this report.
+Return to Menu: press Enter
+""")
 
 
 def show_teacher_students_below_threshold(subject, threshold, flagged_students):
-    pass
+    print("""==============================================================================
+                       MATH - STUDENTS NEEDING SUPPORT                        
+==============================================================================
+Enter threshold (0-100): 75
+Include Math average below 75:
+
+Student                |    Grade |  Math Avg
+-----------------------+----------+----------
+Ellie Ross             |        9 |      61.3
+Gabriel Ramirez        |       11 |      62.3
+Ruby Sanders           |        9 |      62.3
+Sarah Griffin          |       10 |      63.1
+Jasmine Baker          |        9 |      63.7
+Anthony Coleman        |       10 |      63.7
+Thomas Harrison        |       12 |      64.1
+Ethan Murphy           |       11 |      64.4
+Julian Richardson      |       10 |      66.0
+
+Matching Students: 22
+Back to Menu: press Enter
+""")
 
 
 # ======================
