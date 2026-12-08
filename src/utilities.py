@@ -20,7 +20,6 @@ def school_sample_cred():
             # email is the key, row is the value
     return school_sample_data_creds
 
-
 # THIS IS FOR DATA 100 STUDENTS
 def school_sample_100():
     school_sample_data_100 = {}
