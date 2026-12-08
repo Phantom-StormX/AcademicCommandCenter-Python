@@ -1,6 +1,9 @@
 # ======================
 #  * Teacher Functions *
 # ======================
+from universal import show_login_screen
+from utilities import school_sample_cred
+
 
 def show_teacher_menu(teacher_name, subject):
     print("""==============================================================================
@@ -25,25 +28,227 @@ def show_teacher_menu(teacher_name, subject):
 
 
 def show_teacher_subject_roster(teacher_name, subject, roster_rows):
-    # teacher name, what subject they teach, and then the rosters of the students
-    pass
+    print("""==============================================================================
+                       MATH - SCHOOLWIDE STUDENT ROSTER                       
+==============================================================================
+Subject Owner: Theo Bennett
+Assigned Subject: Math | Students: 100
+Page 1 of 10
+
+Student                  |  Grade Level |  Math Avg
+-------------------------+--------------+----------
+Scarlett Allen           |           10 |      87.0
+Kaitlyn Armstrong        |            9 |      89.0
+Isaac Bailey             |           12 |      91.7
+Jasmine Baker            |            9 |      63.7
+Layla Barnes             |            9 |      81.7
+Addison Bell             |           12 |      90.3
+Aaron Brooks             |            9 |      75.1
+Ava Brooks               |           11 |      99.9
+Daniel Brown             |            9 |      88.0
+Leo Bryant               |           12 |      91.1
+
+Next (N) | Previous (P) | Back (B): _
+""")
 
 
 def show_teacher_gradebook(teacher_name, subject, grade_rows):
-    # teacher name, what subject they teach, then the grades each student has
-    pass
+    print("""==============================================================================
+                      MATH - SEVEN ASSESSMENT GRADEBOOK                       
+==============================================================================
+Teacher: Theo Bennett | Students: 100 | Page 1 of 17
+
+Student              |  S1 |  S2 |  S3 |  S4 |  S5 |  S6 |  S7 |    Avg
+---------------------+-----+-----+-----+-----+-----+-----+-----+-------
+Scarlett Allen       |  86 |  79 |  87 |  91 |  86 |  93 |  87 |   87.0
+Kaitlyn Armstrong    |  95 |  97 |  86 |  79 |  79 |  99 |  88 |   89.0
+Isaac Bailey         |  88 |  90 |  90 |  99 |  92 |  91 |  92 |   91.7
+Jasmine Baker        |  63 |  61 |  70 |  62 |  66 |  68 |  56 |   63.7
+Layla Barnes         |  83 |  85 |  84 |  82 |  71 |  88 |  79 |   81.7
+Addison Bell         |  89 |  95 |  84 |  93 |  85 |  89 |  97 |   90.3
+
+Only Math assessment scores are visible.
+Next (N) | Back (B): _
+""")
 
 
 def show_teacher_student_subject_detail(teacher_name, subject, student_detail):
-    # teacher name, what subject they teach, then the students grade details
-    pass
+    print("""==============================================================================
+                         MATH - STUDENT SCORE DETAIL                          
+==============================================================================
+Teacher: Theo Bennett
+Student Email: david.williams@example.edu
+Student: David Williams | Grade Level: 9
+
+Assessment   |   Math
+-------------+-------
+S1           |     80
+S2           |     70
+S3           |     73
+S4           |     81
+S5           |     78
+S6           |     71
+S7           |     71
+
+Math Average: 74.9
+No Science, English, History, or other subject values shown.
+Return to Menu: press Enter
+""")
 
 
 def show_teacher_subject_performance(subject, summary):
-    # teachers subject, then a summary (ex: average, who failed, total students, etc)
-    pass
+    print("""==============================================================================
+                     MATHEMATICS - SCHOOLWIDE PERFORMANCE                     
+==============================================================================
+Students Enrolled: 100
+Subject Mean: 82.6
+Highest Student Average: 99.9
+Lowest Student Average: 61.3
+
+Letter     |  Students
+-----------+----------
+A          |        32
+B          |        28
+C          |        24
+D          |        16
+F          |         0
+
+Students Below 70 in Math: 16
+Only Math performance contributes to this report.
+Return to Menu: press Enter
+""")
 
 
 def show_teacher_students_below_threshold(subject, threshold, flagged_students):
-    # teachers subject, threshold(who's below and who's not), and the students who are below the threshold
-    pass
+    print("""==============================================================================
+                       MATH - STUDENTS NEEDING SUPPORT                        
+==============================================================================
+Enter threshold (0-100): 75
+Include Math average below 75:
+
+Student                |    Grade |  Math Avg
+-----------------------+----------+----------
+Ellie Ross             |        9 |      61.3
+Gabriel Ramirez        |       11 |      62.3
+Ruby Sanders           |        9 |      62.3
+Sarah Griffin          |       10 |      63.1
+Jasmine Baker          |        9 |      63.7
+Anthony Coleman        |       10 |      63.7
+Thomas Harrison        |       12 |      64.1
+Ethan Murphy           |       11 |      64.4
+Julian Richardson      |       10 |      66.0
+
+Matching Students: 22
+Back to Menu: press Enter
+""")
+
+
+# ======================
+#     *  Advisor  *
+# ======================
+
+def show_advisor_menu(admin_menu_choice):
+    print("""==============================================================================
+                       ACADEMIC COMMAND CENTER - ADMIN                        
+==============================================================================""")
+    credientials = school_sample_cred()
+    login, password = show_login_screen()
+    print("Email: " + login)
+    print("Access level: Admin")  # will print account roles
+    print("""1. View All Students
+2. View One Student's Complete Record
+3. Grade-Level Overview
+4. Schoolwide Subject Performance
+5. Advisor Group Performance
+6. Students With Course Average Below 70
+7. Compare Subjects and Assigned Teachers
+8. View Schoolwide Subject Owners
+9. Change My Password
+10. Logout""")
+    admin_menu_choice = input("Select an option(1 - 10): ")
+
+
+def show_advisor_roster(advisor_name, advisees):
+    print(""" ==============================================================================
+                              MY ADVISEE ROSTER                               
+==============================================================================
+Advisor: Amara Okafor | Students: 8
+
+Student                  |   Grade | Overall Avg
+-------------------------+---------+------------
+Adrian Edwards           |       9 |        88.0
+Evelyn Evans             |      11 |        90.3
+William Gutierrez        |      10 |        89.4
+Wyatt Kim                |       9 |        82.1
+James Morales            |      11 |        74.3
+Ruby Sanders             |       9 |        70.7
+Hudson Torres            |      11 |        81.6
+Michael Wilson           |       9 |        92.8
+
+Records filtered by Advisor Email.
+Return to Advisor Menu: press Enter""")
+
+
+def show_advisor_student_averages(advisor_name, student_report):
+    print("""==============================================================================
+                          ADVISEE - COURSE AVERAGES                           
+==============================================================================
+Advisor: Amara Okafor
+Student: Adrian Edwards | Grade 9
+
+Subject             |   Average |    Target |    Gap
+--------------------+-----------+-----------+-------
+Math                |      92.4 |     100.0 |    7.6
+Science             |      83.9 |      93.9 |   10.0
+Foreign Language    |      92.6 |     100.0 |    7.4
+History             |      79.9 |      89.9 |   10.0
+English             |      82.7 |      92.7 |   10.0
+Art                 |      89.9 |      99.9 |   10.0
+P.E.                |      95.0 |     100.0 |    5.0
+
+Overall Average: 88.0
+Return to Advisor Menu: press Enter""")
+
+
+def show_advisor_group_summary(advisor_name, summary):
+    print("""==============================================================================
+                        MY ADVISORY GROUP PERFORMANCE                         
+==============================================================================
+Advisor: Amara Okafor
+Assigned Students: 8
+Group Overall Mean: 83.7
+
+Grade Level  |  Students
+-------------+----------
+9            |         4
+10           |         1
+11           |         3
+12           |         0
+
+Advisees with any course average below 70:
+1
+Return to Advisor Menu: press Enter
+""")
+
+
+def show_advisor_support_list(advisor_name, threshold, flagged_advisees):
+    print("""==============================================================================
+                      ADVISEES - COURSE AVERAGE BELOW 75                      
+==============================================================================
+Advisor: Amara Okafor | Threshold: 75
+
+Student                 | Subject           |  Average
+------------------------+-------------------+---------
+Ruby Sanders            | Math              |     62.3
+Ruby Sanders            | History           |     63.7
+Ruby Sanders            | English           |     68.0
+Ruby Sanders            | Science           |     70.4
+James Morales           | History           |     70.6
+James Morales           | Foreign Language  |     72.3
+Ruby Sanders            | P.E.              |     73.1
+James Morales           | Art               |     73.7
+James Morales           | Science           |     74.9
+
+Low-Subject Records: 9
+Distinct Advisees Flagged: 2
+Return to Advisor Menu: press Enter""")
