@@ -69,6 +69,7 @@ def show_access_denied(reason):
 # ==========================
 
 def show_role_selection_menu(account_name, available_roles):
+    pass
 
 # ======================
 #      * Student *
