@@ -180,3 +180,54 @@ def show_student_performance_summary(student_name, summary):
     This is a snapshot, not a time-series progress chart.
     Return to Student Menu: press Enter
     """)
+
+
+if __name__ == "__main__":
+    """
+    Coach George
+
+    PURPOSE:
+        Added two dictionaries for use in testing & developing student functions.
+        You can call your functions under these dictionaries.
+        Run your functions after the last dictionary.
+
+        USE THIS AS A TEMPLATE FOR THE OTHER VIEW/ USER ROLES.
+        You will have to change the dictionaries used for those.
+
+    HOW TO USE THE DICTIONARIES:
+        - Pass the student_data dictionary into your different functions
+        - Use your resources.
+        - Look back at how to use f-strings
+        - Look back at how to reference a dictionary
+
+    IMPORTANT NOTE:
+        You have to now implement the functionality into the code using 
+        the templates alongside the dictionaries.
+    """
+
+    # TEST DATA. REMOVE WHEN DONE
+    # Use this dictionary to help test change password function
+    student_credential = {
+        'Access_Levels': 'student',
+        'Assigned_Subject': '',
+        'Email': 'mateo.salazar@example.edu',
+        'First_Name': 'Mateo',
+        'Last_Name': 'Salazar',
+        'Password': 'msalazar6591'
+    }
+
+    # TEST DATA. REMOVE WHEN DONE
+    # Use this dictionary to test the student related functions
+    student_data = {'Advisor_Email': 'rafael.silva@example.edu',
+                    'Art': '75; 75; 73; 70; 78; 64; 84',
+                    'Email': 'mateo.salazar@example.edu',
+                    'English': '79; 78; 76; 78; 81; 86; 85',
+                    'First_Name': 'Mateo',
+                    'Foreign_Language': '77; 84; 75; 73; 75; 68; 70',
+                    'Grade_Level': '10',
+                    'History': '87; 74; 86; 77; 82; 74; 80',
+                    'Last_Name': 'Salazar',
+                    'Math': '77; 71; 75; 75; 83; 67; 62',
+                    'P.E.': '71; 84; 78; 85; 73; 73; 67',
+                    'Science': '60; 67; 70; 66; 72; 55; 59'
+                    }
