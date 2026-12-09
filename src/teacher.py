@@ -256,3 +256,25 @@ James Morales           | Science           |     74.9
 Low-Subject Records: 9
 Distinct Advisees Flagged: 2
 Return to Advisor Menu: press Enter""")
+
+teacher_credential= {
+    'Access_levels': 'teacher', 'assigned_subject':'Math',
+    'Email': 'rafael.silva@example.edu',
+    'First_Name': 'Rafael',
+    'Last_Name': 'Silva',
+    'Password': 'rsilva6591'
+}
+
+student_data ={'Advisor_Email': 'rafael.silva@example.edu',
+            'Art': '75; 75; 73; 70; 78; 64; 84',
+            'Email': 'mateo.salazar@example.edu',
+            'English': '79; 78; 76; 78; 81; 86; 85',
+            'First_Name': 'Mateo',
+            'Foreign_Language': '77; 84; 75; 73; 75; 68; 70',
+            'Grade_Level': '10',
+            'History': '87; 74; 86; 77; 82; 74; 80',
+            'Last_Name': 'Salazar',
+            'Math': '77; 71; 75; 75; 83; 67; 62',
+            'P.E.': '71; 84; 78; 85; 73; 73; 67',
+            'Science': '60; 67; 70; 66; 72; 55; 59'
+            }
