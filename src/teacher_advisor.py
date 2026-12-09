@@ -11,7 +11,6 @@ def show_role_selection_menu(username, user_data):
     teach_adv_role = user_data.get("First_Name", "Teacher; Advisor")
     subject = user_data.get("Assigned_Subjects")
 
-
     print(f"""
 ==============================================================================
                         ACCOUNT WITH TWO ACCESS LEVELS                        

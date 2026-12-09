@@ -67,7 +67,7 @@ def show_student_course_averages(student_name, course_averages):
     # students EMAIL and then all of their courses, then average the courses out
 
     print("""
-   ==============================================================================
+==============================================================================
                              MY COURSE AVERAGES                             
 ==============================================================================
 Student: David Williams
@@ -93,51 +93,53 @@ Return to Student Menu: press Enter
 def show_student_subject_scores(student_name, subject, scores):
 
     # you need students name, what subject and then what scores they have in that subject
-    print("""==============================================================================
+    print("""
+==============================================================================
                                  MY SUBJECT SCORES                              
-    ==============================================================================
-    Choose a subject: Math
-    Student: David Williams
-    
-    
-    Assessment   |   Score
-    -------------+--------
-    S1           |      80
-    S2           |      70
-    S3           |      73
-    S4           |      81
-    S5           |      78
-    S6           |      71
-    S7           |      71
-    
-    
-    Math Average: 74.9
-    Invalid subject? Show a friendly error; do not crash.
-    Return to Student Menu: press Enter""")
+==============================================================================
+Choose a subject: Math
+Student: David Williams
+
+
+Assessment   |   Score
+-------------+--------
+S1           |      80
+S2           |      70
+S3           |      73
+S4           |      81
+S5           |      78
+S6           |      71
+S7           |      71
+
+
+Math Average: 74.9
+Invalid subject? Show a friendly error; do not crash.
+Return to Student Menu: press Enter""")
 
 
 def show_student_academic_goals(student_name, goals):
 
 
     # you will need student name, and then the goals they have
-    print("""==============================================================================
-                                 MY ACADEMIC GOALS                              
-                ==============================================================================
-    Subject              |    Current | Initial Target |     Gap
-    ---------------------+------------+----------------+--------
-    Math                 |       74.9 |           84.9 |    10.0
-    Science              |       78.0 |           88.0 |    10.0
-    Foreign Language     |       70.0 |           80.0 |    10.0
-    History              |       78.6 |           88.6 |    10.0
-    English              |       76.0 |           86.0 |    10.0
-    Art                  |       77.9 |           87.9 |    10.0
-    P.E.                 |       75.3 |           85.3 |    10.0
-    
-    
-    Initial Target = min(100, original course average + 10)
-    Gap = max(0, initial target - current average)
-    Targets remain fixed if scores are updated in future.
-    Return to Student Menu: press Enter
+    print("""
+==============================================================================
+                        MY ACADEMIC GOALS                              
+==============================================================================
+Subject              |    Current | Initial Target |     Gap
+---------------------+------------+----------------+--------
+Math                 |       74.9 |           84.9 |    10.0
+Science              |       78.0 |           88.0 |    10.0
+Foreign Language     |       70.0 |           80.0 |    10.0
+History              |       78.6 |           88.6 |    10.0
+English              |       76.0 |           86.0 |    10.0
+Art                  |       77.9 |           87.9 |    10.0
+P.E.                 |       75.3 |           85.3 |    10.0
+
+
+Initial Target = min(100, original course average + 10)
+Gap = max(0, initial target - current average)
+Targets remain fixed if scores are updated in future.
+Return to Student Menu: press Enter
     """)
 
 
@@ -146,49 +148,49 @@ def show_student_study_plan(student_name, study_plan):
 
     # you will need student name, then their studyplan
 
-    print("""==============================================================================
-                                WEEKLY STUDY PLANNER                            
-                ==============================================================================
-    Student: David Williams
-    Available study hours (0-20): 10
-    
-    
-    Subject              |     Gap | Study Hours
-    ---------------------+---------+------------
-    Foreign Language     |    10.0 |           2
-    Math                 |    10.0 |           2
-    P.E.                 |    10.0 |           2
-    English              |    10.0 |           1
-    Art                  |    10.0 |           1
-    Science              |    10.0 |           1
-    History              |    10.0 |           1
-    
-    
-    Total Assigned: 10 of 10 hours
-    Top Priority: Foreign Language
-    Tie rule: lower current average first.
-    Return to Student Menu: press Enter
-    """)
+    print("""
+==============================================================================
+                        WEEKLY STUDY PLANNER                            
+==============================================================================
+Student: David Williams
+Available study hours (0-20): 10
+
+
+Subject              |     Gap | Study Hours
+---------------------+---------+------------
+Foreign Language     |    10.0 |           2
+Math                 |    10.0 |           2
+P.E.                 |    10.0 |           2
+English              |    10.0 |           1
+Art                  |    10.0 |           1
+Science              |    10.0 |           1
+History              |    10.0 |           1
+
+
+Total Assigned: 10 of 10 hours
+Top Priority: Foreign Language
+Tie rule: lower current average first.
+Return to Student Menu: press Enter""")
 
 
 def show_student_performance_summary(student_name, summary):
 
 
     # you will need student name, then their performance summary
-    print("""==============================================================================
-                               MY PERFORMANCE SUMMARY                           
-                ==============================================================================
-    Student: David Williams
-    Overall Average: 75.8 (C)
-    Highest Subject: History (78.6)
-    Lowest Subject:  Foreign Language (70.0)
-    Courses Below 70: 0
-    Courses Meeting Target: 0
-    
-    
-    This is a snapshot, not a time-series progress chart.
-    Return to Student Menu: press Enter
-    """)
+    print("""
+==============================================================================
+                        MY PERFORMANCE SUMMARY                           
+==============================================================================
+Student: David Williams
+Overall Average: 75.8 (C)
+Highest Subject: History (78.6)
+Lowest Subject:  Foreign Language (70.0)
+Courses Below 70: 0
+Courses Meeting Target: 0
+
+
+This is a snapshot, not a time-series progress chart.
+Return to Student Menu: press Enter""")
 
 
 if __name__ == "__main__":
