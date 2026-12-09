@@ -1,32 +1,39 @@
 # ======================
 #      * Student *
 # ======================
+import utilities
 
-def show_student_menu(student_name):
+def show_student_menu(username, user_data):
     # you will need the name and then a list of access points
-    print('''==============================================================================
-                             ACADEMIC COMMAND CENTER - STUDENT                      
-       ==============================================================================
-       ''')
-    print(f'''
-       welcome, {student_name}
-    
-       1. View My Profile
-       2. View My Course Averages
-       3. View My Seven Subject Scores
-       4. View My Academic Goals
-       5. Generate Study Plan
-       6. View Performance Summary
-       7. Change My Password
-       8. Logout
-       ''')
+    student_data = utilities.school_sample_100()
+    data_master_key = student_data.get(username, {})
+    student_name = user_data.get("First_Name","Student")
+    grade_level = data_master_key.get("Grade_Level")
 
-    student_choice = input( 'Select an option (1-8)):').strip()
-    if student_choice == "8":
-        print('logging out...')
-        return
-    else:
-        print(f'option {student_choice} is not hooked up yet')
+    while True:
+        print('''
+==============================================================================
+                     ACADEMIC COMMAND CENTER - STUDENT                      
+==============================================================================''')
+        print(f'''
+Welcome, {student_name} | Grade Level: {grade_level}
+        
+1. View My Profile
+2. View My Course Averages
+3. View My Seven Subject Scores
+4. View My Academic Goals
+5. Generate Study Plan
+6. View Performance Summary
+7. Change My Password
+8. Logout''')
+
+        student_choice = input('Select an option (1-8):').strip()
+        if student_choice == "8":
+            print('logging out...')
+            break
+        else:
+            print(f'option {student_choice} is not hooked up yet')
+            return
 
 
 

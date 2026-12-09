@@ -1,17 +1,24 @@
 # ==========================
 #   *  Teacher/Advisor  *
 # ==========================
+import utilities
 
-def show_role_selection_menu(account_name, available_roles):
+def show_role_selection_menu(username, user_data):
     # this will need to go to EMAIL, then to what ROLE that certain user has
+    teach_adv_data = utilities.school_sample_cred()
+    cred_master_key = teach_adv_data.get(username,{})
+    teach_adv_email = user_data.get("Email", username)
+    teach_adv_role = user_data.get("First_Name", "Teacher; Advisor")
+    subject = user_data.get("Assigned_Subjects")
 
-    print("""
-    ==============================================================================
+
+    print(f"""
+==============================================================================
                         ACCOUNT WITH TWO ACCESS LEVELS                        
 ==============================================================================
-Account: mei.chen@example.edu
-Role(s): teacher; advisor
-Assigned Subject: Science
+Account: {teach_adv_email}
+Role(s): {teach_adv_role}
+Assigned Subject: {subject}
 Own Advisees: 9
 
 Choose authorized workspace:

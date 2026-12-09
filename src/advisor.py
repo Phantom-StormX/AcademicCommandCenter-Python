@@ -3,13 +3,18 @@
 #     *  Advisor  *
 # ======================
 
-def show_advisor_menu(advisor_name):
-    print("""==============================================================================
+def show_advisor_menu(username, user_data):
+    advisor_email = user_data.get("Email", username)
+    advisor_role = user_data.get("Access_Levels", "Advisor")
+
+    print("""
+==============================================================================
                        ACADEMIC COMMAND CENTER - ADMIN                        
 ==============================================================================""")
-    print("Email: " + "username")
-    print("Access level: Admin")  # will print account roles
-    print("""1. View All Students
+    print(f"Email: {advisor_email}")
+    print(f"Access level: {advisor_role}")
+    print("""
+1. View All Students
 2. View One Student's Complete Record
 3. Grade-Level Overview
 4. Schoolwide Subject Performance

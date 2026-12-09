@@ -2,12 +2,16 @@
 # ======================
 #     *  Admin  *
 # ======================
-def show_admin_menu(admin_name):
-    print("""==============================================================================
+def show_admin_menu(username, user_data):
+    admin_email = user_data.get("Email",username)
+    admin_role = user_data.get("Access_Levels","Admin")
+
+    print(f"""
+==============================================================================
                        ACADEMIC COMMAND CENTER - ADMIN                        
 ==============================================================================
-Email: admin01@example.edu
-Access Level: admin
+Email: {admin_email}
+Access Level: {admin_role}
 
 1. View All Students
 2. View One Student's Complete Record

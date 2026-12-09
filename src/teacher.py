@@ -1,16 +1,21 @@
 # ======================
 #  * Teacher Functions *
 # ======================
+import utilities
 
-
-def show_teacher_menu(teacher_name, subject):
-    print("""==============================================================================
+def show_teacher_menu(username, user_data):
+    teacher_email = user_data.get("Email",username)
+    teacher_role = user_data.get("Access_Levels","Teacher")
+    subject = user_data.get("Assigned_Subject")
+    print(f""" 
+==============================================================================
                       ACADEMIC COMMAND CENTER - TEACHER                       
-==============================================================================""")
-    print("Email: " + "username")
-    print() # will print account roles
-    print() # will print teachers subject
-    print("""1. View Math Student Roster (100 students)
+==============================================================================
+Email: {teacher_email}
+Account Roles: {teacher_role}
+Assigned Subject: {subject}
+
+1. View Math Student Roster (100 students)
 2. View Math Schoolwide Gradebook
 3. View One Student's Math Assessment Scores
 4. View Math Performance Summary
@@ -18,7 +23,8 @@ def show_teacher_menu(teacher_name, subject):
 6. Change My Password
 7. Switch to Advisor Dashboard
 8. Logout
-""")
+
+Select an option (1-8): _ """)
 
     teacher_menu_choice = input("Select an option(1 - 8): ")
 
