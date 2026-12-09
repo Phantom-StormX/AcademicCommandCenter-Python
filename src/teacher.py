@@ -1,8 +1,6 @@
 # ======================
 #  * Teacher Functions *
 # ======================
-from universal import show_login_screen
-from utilities import school_sample_cred
 
 
 def show_teacher_menu(teacher_name, subject):
@@ -151,9 +149,9 @@ def show_advisor_menu(admin_menu_choice):
     print("""==============================================================================
                        ACADEMIC COMMAND CENTER - ADMIN                        
 ==============================================================================""")
-    credientials = school_sample_cred()
-    login, password = show_login_screen()
-    print("Email: " + login)
+    # credientials = school_sample_cred()
+    # login, password = show_login_screen()
+    # print("Email: " + login)
     print("Access level: Admin")  # will print account roles
     print("""1. View All Students
 2. View One Student's Complete Record

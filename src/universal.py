@@ -2,6 +2,11 @@
 #   * Universal functions *
 # ===========================
 import utilities
+from admin import show_admin_menu
+from student import show_student_menu
+from teacher import show_teacher_menu, show_advisor_menu
+from teacher_advisor import show_role_selection_menu
+
 
 def show_login_screen():
     print(r'''
@@ -21,6 +26,23 @@ Assigned subject: {credentials[username]["Assigned_Subject"]}
 """)
         else:
             print('invalid email or password please try again')
+
+        access_level = credentials[username]["Access_Levels"]
+
+        access_level_menu = {
+            "Student" : show_student_menu(),
+            "Teacher" : show_teacher_menu(),
+            "Advisor/Teacher" : show_role_selection_menu(),
+            "Advisor": show_advisor_menu(),
+            "Admin" : show_admin_menu()
+        }
+
+        menu = access_level_menu.get(access_level)
+
+        if menu:
+            menu(credentials[username]["First_Name"])
+        else:
+            print('no menu used for access level')
 
 
 

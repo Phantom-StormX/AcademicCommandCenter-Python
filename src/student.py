@@ -2,15 +2,14 @@
 #      * Student *
 # ======================
 
-
 def show_student_menu(student_name):
     # you will need the name and then a list of access points
     print('''==============================================================================
                              ACADEMIC COMMAND CENTER - STUDENT                      
        ==============================================================================
        ''')
-    print('''
-    
+    print(f'''
+       welcome, {student_name}
     
        1. View My Profile
        2. View My Course Averages
@@ -20,12 +19,15 @@ def show_student_menu(student_name):
        6. View Performance Summary
        7. Change My Password
        8. Logout
-    
-    
-       studnet_menu_choice = Input( Select an option (1-8)): _
-    
-    
        ''')
+
+    student_choice = input( 'Select an option (1-8)):').strip()
+    if student_choice == "8":
+        print('logging out...')
+        return
+    else:
+        print(f'option {student_choice} is not hooked up yet')
+
 
 
 def show_student_profile(profile):
