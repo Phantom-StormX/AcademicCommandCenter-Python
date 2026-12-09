@@ -29,4 +29,3 @@ Choose authorized workspace:
 
 Choice: _
     """)
-    pass

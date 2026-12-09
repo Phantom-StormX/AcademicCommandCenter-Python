@@ -31,7 +31,7 @@ Assigned subject: {credentials[username]["Assigned_Subject"]}
 
         access_level_menu = {
             "Student" : show_student_menu('student_name'),
-            "Teacher" : show_teacher_menu(),
+            "Teacher" : show_teacher_menu('username', 'user_data'),
             "Advisor/Teacher" : show_role_selection_menu(),
             "Advisor": show_advisor_menu(),
             "Admin" : show_admin_menu()
