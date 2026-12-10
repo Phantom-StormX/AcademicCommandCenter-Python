@@ -4,9 +4,9 @@ import utilities
 # ======================
 #     *  Admin  *
 # ======================
-def show_admin_menu(username, user_data):
-    admin_email = user_data.get("Email",username)
-    admin_role = user_data.get("Access_Levels","Admin")
+def show_admin_menu(admin_username, admin_user_data):
+    admin_email = admin_user_data.get("Email", admin_username)
+    admin_role = admin_user_data.get("Access_Levels", "Admin")
 
     print(f"""
 ==============================================================================

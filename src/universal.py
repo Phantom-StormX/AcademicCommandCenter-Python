@@ -6,7 +6,7 @@ from admin import show_admin_menu
 from student import show_student_menu
 from teacher import show_teacher_menu, show_advisor_menu
 from teacher_advisor import show_role_selection_menu
-
+from advisor import show_advisor_menu
 
 def show_login_screen():
     print(r'''
