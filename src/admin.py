@@ -1,3 +1,5 @@
+import utilities
+
 
 # ======================
 #     *  Admin  *
@@ -211,3 +213,8 @@ Only an authorized admin may review this table.
 Return to Admin Menu: press Enter
 """)
     # shows the subject, teacher name, and their access levels
+
+if __name__ == "__main__":
+
+    student_data = utilities.school_sample_100()
+    show_admin_all_students(student_data)

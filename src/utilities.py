@@ -1,7 +1,5 @@
 import csv
 
-import show_login_screen
-
 students_file_path = "../working_data/School_Sample_Data_100_Students.csv"
 credentials_file_path = "../working_data/School_Sample_Data_Credentials.csv"
 
