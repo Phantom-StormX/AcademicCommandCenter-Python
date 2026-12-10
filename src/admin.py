@@ -25,20 +25,35 @@ Access Level: {admin_role}
 8. View Schoolwide Subject Owners
 9. Change My Password
 10. Logout
-
-Select an option (1-10): _
 """)
+admin_option = input("Select an option (1-10): ")
+
+
     # need admins name, access level, then a list of what they need
 
 
 def show_admin_all_students(student_directory):
-    print("""==============================================================================
+
+    print(f"""==============================================================================
                            ALL STUDENTS - DIRECTORY                           
 ==============================================================================
-Students: 100 | Page 1 of 10
+Students: 100
+
+
 
 Student               | Grade | Advisor Email                 | Overall
 ----------------------+-------+-------------------------------+--------
+""")
+    for student_row in student_directory.values():
+        first = student_row['First_Name']
+        last = student_row['Last_Name']
+        grade = student_row['Grade_Level']
+        advisor_email = student_row['Advisor_Email']
+        print(f"{first} {last}        |    {grade} | {advisor_email}      |    tbd")
+
+
+
+    """
 Scarlett Allen        |    10 | elliot.vance@example.edu      |    87.7
 Kaitlyn Armstrong     |     9 | simone.patel@example.edu      |    88.8
 Isaac Bailey          |    12 | mei.chen@example.edu          |    83.4
@@ -50,7 +65,7 @@ Ava Brooks            |    11 | mei.chen@example.edu          |    96.2
 Daniel Brown          |     9 | caleb.jenkins@example.edu     |    84.8
 
 Next (N) | Previous (P) | Back (B): _
-""")
+"""
     # shows literally all the students names emails and overall score
 
 
