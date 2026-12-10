@@ -10,6 +10,7 @@ def show_student_menu(username, user_data):
     student_name = user_data.get("First_Name","Student")
     grade_level = data_master_key.get("Grade_Level")
 
+
     while True:
         print('''
 ==============================================================================
@@ -63,10 +64,10 @@ def show_student_profile(profile):
     # make it specific student not all of them
 
 
-def show_student_course_averages(student_name, course_averages):
+def show_student_course_averages(student_row):
     # students EMAIL and then all of their courses, then average the courses out
 
-    print("""
+    print(f"""
    ==============================================================================
                              MY COURSE AVERAGES                             
 ==============================================================================
@@ -75,13 +76,13 @@ Student: David Williams
 
 Subject              |   Average | Letter
 ---------------------+-----------+--------
-Math                 |      74.9 | C     
-Science              |      78.0 | C     
-Foreign Language     |      70.0 | C     
-History              |      78.6 | C     
-English              |      76.0 | C     
-Art                  |      77.9 | C     
-P.E.                 |      75.3 | C     
+Math                 |      {calculate_course_averages('Math', student_data)} | C     
+Science              |      {calculate_course_averages('Science', student_data)} | C     
+Foreign Language     |      {calculate_course_averages('Foreign_Language', student_data)} | C     
+History              |      {calculate_course_averages('History', student_data)} | C     
+English              |      {calculate_course_averages('English', student_data)} | C     
+Art                  |      {calculate_course_averages('Art', student_data)} | C     
+P.E.                 |      {calculate_course_averages('P.E.', student_data)} | C     
 
 
 Overall Average: 75.8 (C)
@@ -89,6 +90,19 @@ Course Average = Mean of S1 through S7.
 Return to Student Menu: press Enter
 """)
 
+
+def calculate_course_averages(subject, student_data):
+
+    subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
+
+    subject_scores = student_data[subject].split(';')
+    scores = [int(score) for score in subject_scores]
+    return sum(scores) / len(scores)
+
+def calculate_student_overall_average(student_row):
+    subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
+    averages = [calculate_course_averages(subject,student_row) for subject in subjects]
+    return sum(averages) / len(averages)
 
 def show_student_subject_scores(student_name, subject, scores):
 
@@ -139,6 +153,17 @@ def show_student_academic_goals(student_name, goals):
     Targets remain fixed if scores are updated in future.
     Return to Student Menu: press Enter
     """)
+
+  #course_averages = {}
+
+
+    #for subject in subjects:
+        #scores = student_data[subject].split(';')
+        #scores = [int(score) for score in scores]
+        #course_averages[subject] = sum(scores) / len(scores)
+    #return course_averages
+
+
 
 
 def show_student_study_plan(student_name, study_plan):
@@ -240,3 +265,7 @@ if __name__ == "__main__":
                     'P.E.': '71; 84; 78; 85; 73; 73; 67',
                     'Science': '60; 67; 70; 66; 72; 55; 59'
                     }
+
+    #print(calculate_course_averages('Science', student_data))
+    #show_student_course_averages(student_data)
+    print(calculate_student_overall_average(student_data))
