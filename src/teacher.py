@@ -31,120 +31,97 @@ Select an option (1-8): _ """)
     pass
 
 
-def show_teacher_subject_roster(teacher_name, subject, roster_rows):
-    print("""==============================================================================
-                       MATH - SCHOOLWIDE STUDENT ROSTER                       
+def show_teacher_subject_roster(teacher_credentials, roster_rows):
+
+
+    print(f"""==============================================================================
+                       {teacher_credentials['Assigned_Subject']} - SCHOOLWIDE STUDENT ROSTER                       
 ==============================================================================
-Subject Owner: Theo Bennett
-Assigned Subject: Math | Students: 100
+Subject Owner: {teacher_credentials['First_Name']} {teacher_credentials['Last_Name']}
+Assigned Subject: {teacher_credentials['Assigned_Subject']} | Students: {len(roster_rows)}
 Page 1 of 10
 
 Student                  |  Grade Level |  Math Avg
--------------------------+--------------+----------
-Scarlett Allen           |           10 |      87.0
-Kaitlyn Armstrong        |            9 |      89.0
-Isaac Bailey             |           12 |      91.7
-Jasmine Baker            |            9 |      63.7
-Layla Barnes             |            9 |      81.7
-Addison Bell             |           12 |      90.3
-Aaron Brooks             |            9 |      75.1
-Ava Brooks               |           11 |      99.9
-Daniel Brown             |            9 |      88.0
-Leo Bryant               |           12 |      91.1
-
-Next (N) | Previous (P) | Back (B): _
-""")
+-------------------------+--------------+----------""")
+for student in roster_rows:
+    print(f"{student['First_Name']} {student['Last_Name']} {student['Grade_Level']} {student['Average']}")
+print("Next (N) | Previous (P) | Back (B): _")
 
 
-def show_teacher_gradebook(teacher_name, subject, grade_rows):
-    print("""==============================================================================
-                      MATH - SEVEN ASSESSMENT GRADEBOOK                       
+def show_teacher_gradebook(teacher_credentials, subject, grade_rows):
+    print(f"""==============================================================================
+                       {subject}- SEVEN ASSESSMENT GRADEBOOK                       
 ==============================================================================
-Teacher: Theo Bennett | Students: 100 | Page 1 of 17
+Teacher: {teacher_credentials['First_Name']} {teacher_credentials['Last_Name']}| Students: {grade_rows} | Page 1 of 17
 
 Student              |  S1 |  S2 |  S3 |  S4 |  S5 |  S6 |  S7 |    Avg
----------------------+-----+-----+-----+-----+-----+-----+-----+-------
-Scarlett Allen       |  86 |  79 |  87 |  91 |  86 |  93 |  87 |   87.0
-Kaitlyn Armstrong    |  95 |  97 |  86 |  79 |  79 |  99 |  88 |   89.0
-Isaac Bailey         |  88 |  90 |  90 |  99 |  92 |  91 |  92 |   91.7
-Jasmine Baker        |  63 |  61 |  70 |  62 |  66 |  68 |  56 |   63.7
-Layla Barnes         |  83 |  85 |  84 |  82 |  71 |  88 |  79 |   81.7
-Addison Bell         |  89 |  95 |  84 |  93 |  85 |  89 |  97 |   90.3
-
-Only Math assessment scores are visible.
+---------------------+-----+-----+-----+-----+-----+-----+-----+-------""")
+    for row in grade_rows:
+        print(f"{row['First_Name']} {row['Last_Name']} {row['S1']} {row['S2']} {row['S3']} {row['S4']} {row['S5']} {row['S6']} {row['S7']} {row['Average']}")
+print("""Only {subject} assessment scores are visible.
 Next (N) | Back (B): _
 """)
 
 
-def show_teacher_student_subject_detail(teacher_name, subject, student_detail):
-    print("""==============================================================================
-                         MATH - STUDENT SCORE DETAIL                          
+
+def show_teacher_student_subject_detail(teacher_credentials, subject, student_detail):
+    print(f"""==============================================================================
+                         {subject} - STUDENT SCORE DETAIL                          
 ==============================================================================
-Teacher: Theo Bennett
-Student Email: david.williams@example.edu
-Student: David Williams | Grade Level: 9
+Teacher: {teacher_credentials ['First_Name']} {teacher_credentials['Last_Name']} 
+Student Email: {student_detail ['Email']}
+Student: {student_detail ['First_Name']} {student_detail ['Last_Name']} | Grade Level: {student_detail['Grade_Level']}
 
-Assessment   |   Math
+Assessment   | {subject}
 -------------+-------
-S1           |     80
-S2           |     70
-S3           |     73
-S4           |     81
-S5           |     78
-S6           |     71
-S7           |     71
+S1           |     {student_detail}
+S2           |     {student_detail}
+S3           |     {student_detail}
+S4           |     {student_detail}
+S5           |     {student_detail}
+S6           |     {student_detail}
+S7           |     {student_detail}
 
-Math Average: 74.9
+{subject} Average: {student_detail ['Average']}
 No Science, English, History, or other subject values shown.
 Return to Menu: press Enter
 """)
 
 
 def show_teacher_subject_performance(subject, summary):
-    print("""==============================================================================
-                     MATHEMATICS - SCHOOLWIDE PERFORMANCE                     
+    print(f"""==============================================================================
+                     {subject} - SCHOOLWIDE PERFORMANCE                     
 ==============================================================================
-Students Enrolled: 100
-Subject Mean: 82.6
-Highest Student Average: 99.9
-Lowest Student Average: 61.3
+Students Enrolled: {summary ['enrolled']}
+Subject Mean: {summary ['mean']}
+Highest Student Average: {summary ['highest']}
+Lowest Student Average: {summary['lowest']}
 
 Letter     |  Students
------------+----------
-A          |        32
-B          |        28
-C          |        24
-D          |        16
-F          |         0
-
-Students Below 70 in Math: 16
-Only Math performance contributes to this report.
-Return to Menu: press Enter
-""")
+-----------+----------""")
+    for letter in letters:
+     print(f"{letter['A', 'B', 'C','D','F']} {summary[letter]}")
+     print(""" Students Below 70 in {subject}: {summary ['below 70']}
+     Only {subject} performance contributes to this report.
+     Return to Menu: press Enter""")
 
 
 def show_teacher_students_below_threshold(subject, threshold, flagged_students):
-    print("""==============================================================================
-                       MATH - STUDENTS NEEDING SUPPORT                        
+    print(f"""==============================================================================
+                      {subject}  - STUDENTS NEEDING SUPPORT                        
 ==============================================================================
-Enter threshold (0-100): 75
-Include Math average below 75:
+Enter threshold (0-100): {threshold}
+Include {subject} average below {threshold}:
 
-Student                |    Grade |  Math Avg
------------------------+----------+----------
-Ellie Ross             |        9 |      61.3
-Gabriel Ramirez        |       11 |      62.3
-Ruby Sanders           |        9 |      62.3
-Sarah Griffin          |       10 |      63.1
-Jasmine Baker          |        9 |      63.7
-Anthony Coleman        |       10 |      63.7
-Thomas Harrison        |       12 |      64.1
-Ethan Murphy           |       11 |      64.4
-Julian Richardson      |       10 |      66.0
+Student                |    Grade | {subject} Avg
+-----------------------+----------+----------""")
 
-Matching Students: 22
-Back to Menu: press Enter
-""")
+for student in flagged_students:
+    print(f"{student['First_Name']} {student ['Last_Name']} {student['Grade_Level']} {student['Average']}")
+
+print(f""""
+Matching Students: {len(flagged_students)} Back to Menu: press Enter""")
+
 
 
 # ======================
@@ -173,108 +150,81 @@ def show_advisor_menu(admin_menu_choice):
 
 
 def show_advisor_roster(advisor_name, advisees):
-    print(""" ==============================================================================
+    print(f""" ==============================================================================
                               MY ADVISEE ROSTER                               
 ==============================================================================
-Advisor: Amara Okafor | Students: 8
+Advisor: {advisor_name} | Students: {len(advisees)}
 
 Student                  |   Grade | Overall Avg
--------------------------+---------+------------
-Adrian Edwards           |       9 |        88.0
-Evelyn Evans             |      11 |        90.3
-William Gutierrez        |      10 |        89.4
-Wyatt Kim                |       9 |        82.1
-James Morales            |      11 |        74.3
-Ruby Sanders             |       9 |        70.7
-Hudson Torres            |      11 |        81.6
-Michael Wilson           |       9 |        92.8
-
-Records filtered by Advisor Email.
+-------------------------+---------+------------""")
+    for student in advisees:
+        print(f"{student['First_Name']} {student['Last_Name']} {student ['grade_Level']} {student['Overall_Avg']}")
+    print("""Records filtered by Advisor Email.
 Return to Advisor Menu: press Enter""")
 
 
 def show_advisor_student_averages(advisor_name, student_report):
-    print("""==============================================================================
+    print(f"""==============================================================================
                           ADVISEE - COURSE AVERAGES                           
 ==============================================================================
-Advisor: Amara Okafor
-Student: Adrian Edwards | Grade 9
+Advisor: {advisor_name}
+Student: {student_report['First_Name']} {student ['Last_Name']} | Grade {student_report['Grade_Level']}
 
 Subject             |   Average |    Target |    Gap
---------------------+-----------+-----------+-------
-Math                |      92.4 |     100.0 |    7.6
-Science             |      83.9 |      93.9 |   10.0
-Foreign Language    |      92.6 |     100.0 |    7.4
-History             |      79.9 |      89.9 |   10.0
-English             |      82.7 |      92.7 |   10.0
-Art                 |      89.9 |      99.9 |   10.0
-P.E.                |      95.0 |     100.0 |    5.0
+--------------------+-----------+-----------+-------""")
 
-Overall Average: 88.0
+for course in student_report['course']:
+        print(f" {student['Subject']} {course['Average']} {course['Target']} {student['Gap']}")
+
+print("""Overall Average: 88.0
 Return to Advisor Menu: press Enter""")
 
 
 def show_advisor_group_summary(advisor_name, summary):
-    print("""==============================================================================
+    print(f"""==============================================================================
                         MY ADVISORY GROUP PERFORMANCE                         
 ==============================================================================
-Advisor: Amara Okafor
-Assigned Students: 8
-Group Overall Mean: 83.7
+Advisor: {advisor_name}
+Assigned Students: {summary}
+Group Overall Mean: {summary}
 
 Grade Level  |  Students
--------------+----------
-9            |         4
-10           |         1
-11           |         3
-12           |         0
-
-Advisees with any course average below 70:
-1
+-------------+----------""")
+    for grande in levels:
+        print(f"{grade} {summary['grade']}")
+    print("""Advisees with any course average below 70: {summary}
 Return to Advisor Menu: press Enter
 """)
 
 
 def show_advisor_support_list(advisor_name, threshold, flagged_advisees):
-    print("""==============================================================================
+    print(f"""==============================================================================
                       ADVISEES - COURSE AVERAGE BELOW 75                      
 ==============================================================================
-Advisor: Amara Okafor | Threshold: 75
+Advisor: {advisor_name} | Threshold: {threshold}
 
 Student                 | Subject           |  Average
-------------------------+-------------------+---------
-Ruby Sanders            | Math              |     62.3
-Ruby Sanders            | History           |     63.7
-Ruby Sanders            | English           |     68.0
-Ruby Sanders            | Science           |     70.4
-James Morales           | History           |     70.6
-James Morales           | Foreign Language  |     72.3
-Ruby Sanders            | P.E.              |     73.1
-James Morales           | Art               |     73.7
-James Morales           | Science           |     74.9
+------------------------+-------------------+---------""")
+    for record in flagged_advisees:
+        print(f"{record['First_Name']} {record['Last_Name']} {record['Subject']} {record['Average']}")
+        if name not in flagged_advisees:
+            print("They are not flagged")
 
-Low-Subject Records: 9
-Distinct Advisees Flagged: 2
-Return to Advisor Menu: press Enter""")
 
-teacher_credential= {
-    'Access_levels': 'teacher', 'assigned_subject':'Math',
-    'Email': 'rafael.silva@example.edu',
-    'First_Name': 'Rafael',
-    'Last_Name': 'Silva',
-    'Password': 'rsilva6591'
-}
 
-student_data ={'Advisor_Email': 'rafael.silva@example.edu',
-            'Art': '75; 75; 73; 70; 78; 64; 84',
-            'Email': 'mateo.salazar@example.edu',
-            'English': '79; 78; 76; 78; 81; 86; 85',
-            'First_Name': 'Mateo',
-            'Foreign_Language': '77; 84; 75; 73; 75; 68; 70',
-            'Grade_Level': '10',
-            'History': '87; 74; 86; 77; 82; 74; 80',
-            'Last_Name': 'Salazar',
-            'Math': '77; 71; 75; 75; 83; 67; 62',
-            'P.E.': '71; 84; 78; 85; 73; 73; 67',
-            'Science': '60; 67; 70; 66; 72; 55; 59'
-            }
+
+#Low-Subject Records: 9
+#Distinct Advisees Flagged: 2
+#Return to Advisor Menu: press Enter""")
+
+if __name__ == "__main__":
+
+    user_credentials = utilities.school_sample_cred()
+
+    teacher_email = user_credentials.get("lucia.rivera.foreignlanguage@example.edu", "NOT FOUND")
+    teacher_role = user_credentials.get("Access_Levels", "Teacher")
+    subject = user_credentials.get("Assigned_Subject")
+
+    data= utilities.school_sample_100()
+
+    show_teacher_subject_roster(teacher_email,data)
