@@ -3,9 +3,9 @@
 #     *  Advisor  *
 # ======================
 
-def show_advisor_menu(username, user_data):
-    advisor_email = user_data.get("Email", username)
-    advisor_role = user_data.get("Access_Levels", "Advisor")
+def show_advisor_menu(advis_username, advis_user_data):
+    advisor_email = advis_user_data.get("Email", advis_username)
+    advisor_role = advis_user_data.get("Access_Levels", "Advisor")
 
     print("""
 ==============================================================================

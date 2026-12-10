@@ -32,7 +32,8 @@ Select an option (1-8): _ """)
 
 
 def show_teacher_subject_roster(teacher_name, subject, roster_rows):
-    print("""==============================================================================
+    print("""
+==============================================================================
                        MATH - SCHOOLWIDE STUDENT ROSTER                       
 ==============================================================================
 Subject Owner: Theo Bennett
@@ -57,7 +58,8 @@ Next (N) | Previous (P) | Back (B): _
 
 
 def show_teacher_gradebook(teacher_name, subject, grade_rows):
-    print("""==============================================================================
+    print("""
+==============================================================================
                       MATH - SEVEN ASSESSMENT GRADEBOOK                       
 ==============================================================================
 Teacher: Theo Bennett | Students: 100 | Page 1 of 17
@@ -77,7 +79,8 @@ Next (N) | Back (B): _
 
 
 def show_teacher_student_subject_detail(teacher_name, subject, student_detail):
-    print("""==============================================================================
+    print("""
+==============================================================================
                          MATH - STUDENT SCORE DETAIL                          
 ==============================================================================
 Teacher: Theo Bennett
@@ -101,7 +104,8 @@ Return to Menu: press Enter
 
 
 def show_teacher_subject_performance(subject, summary):
-    print("""==============================================================================
+    print("""
+==============================================================================
                      MATHEMATICS - SCHOOLWIDE PERFORMANCE                     
 ==============================================================================
 Students Enrolled: 100
@@ -124,7 +128,8 @@ Return to Menu: press Enter
 
 
 def show_teacher_students_below_threshold(subject, threshold, flagged_students):
-    print("""==============================================================================
+    print("""
+==============================================================================
                        MATH - STUDENTS NEEDING SUPPORT                        
 ==============================================================================
 Enter threshold (0-100): 75
@@ -152,7 +157,8 @@ Back to Menu: press Enter
 # ======================
 
 def show_advisor_menu(admin_menu_choice):
-    print("""==============================================================================
+    print("""
+==============================================================================
                        ACADEMIC COMMAND CENTER - ADMIN                        
 ==============================================================================""")
     # credientials = school_sample_cred()
@@ -173,7 +179,8 @@ def show_advisor_menu(admin_menu_choice):
 
 
 def show_advisor_roster(advisor_name, advisees):
-    print(""" ==============================================================================
+    print(""" 
+==============================================================================
                               MY ADVISEE ROSTER                               
 ==============================================================================
 Advisor: Amara Okafor | Students: 8
@@ -194,7 +201,8 @@ Return to Advisor Menu: press Enter""")
 
 
 def show_advisor_student_averages(advisor_name, student_report):
-    print("""==============================================================================
+    print("""
+==============================================================================
                           ADVISEE - COURSE AVERAGES                           
 ==============================================================================
 Advisor: Amara Okafor
@@ -215,7 +223,8 @@ Return to Advisor Menu: press Enter""")
 
 
 def show_advisor_group_summary(advisor_name, summary):
-    print("""==============================================================================
+    print("""
+==============================================================================
                         MY ADVISORY GROUP PERFORMANCE                         
 ==============================================================================
 Advisor: Amara Okafor
@@ -236,7 +245,8 @@ Return to Advisor Menu: press Enter
 
 
 def show_advisor_support_list(advisor_name, threshold, flagged_advisees):
-    print("""==============================================================================
+    print("""
+==============================================================================
                       ADVISEES - COURSE AVERAGE BELOW 75                      
 ==============================================================================
 Advisor: Amara Okafor | Threshold: 75

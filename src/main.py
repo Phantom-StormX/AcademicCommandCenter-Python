@@ -12,8 +12,10 @@ READ and WRITE only your copies inside working_data/.
 """
 import universal
 
+
 def main():
-    print(universal.show_login_screen())
+    universal.show_login_screen()
+
 
 if __name__ == "__main__":
     main()
