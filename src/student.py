@@ -2,14 +2,14 @@
 #      * Student *
 # ======================
 import utilities
+import universal
 
 def show_student_menu(username, user_data):
     # you will need the name and then a list of access points
     student_data = utilities.school_sample_100()
     data_master_key = student_data.get(username, {})
-    student_name = user_data.get("First_Name","Student")
+    student_name = user_data.get("First_Name", "Student")
     grade_level = data_master_key.get("Grade_Level")
-
 
     while True:
         print('''
@@ -29,21 +29,32 @@ Welcome, {student_name} | Grade Level: {grade_level}
 8. Logout''')
 
         student_choice = input('Select an option (1-8):').strip()
+
         if student_choice == "8":
             print('logging out...')
             break
+        elif student_choice == "7":
+            print(universal.show_change_password_screen())
+        elif student_choice == "6":
+            print(show_student_performance_summary())
+        elif student_choice == "5":
+            print(show_student_study_plan())
+        elif student_choice == "4":
+            print(show_student_academic_goals())
+        elif student_choice == "3":
+            print(show_student_subject_scores())
+        elif student_choice == "2":
+            print(show_student_course_averages())
+        elif student_choice == "1":
+            print(show_student_profile())
         else:
-            print(f'option {student_choice} is not hooked up yet')
+            print(f'option {student_choice} is not hooked up yet or invalid, try again')
             return
 
 
-
 def show_student_profile(profile):
-
-
     # this will need all the students profiles (honestly just grab the function from above and connect it to this function)
     # make it specific student not all of them
-
 
     print("""
     ==============================================================================
@@ -58,7 +69,6 @@ def show_student_profile(profile):
     
     Return to Student Menu: press Enter
     """)
-
 
     # this will need all the students profiles (honestly just grab the function from above and connect it to this function)
     # make it specific student not all of them
@@ -92,20 +102,20 @@ Return to Student Menu: press Enter
 
 
 def calculate_course_averages(subject, student_data):
-
-    subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
+    subjects = ['Math', 'Science', 'Foreign_Language', 'History', 'English', 'Art', 'P.E.']
 
     subject_scores = student_data[subject].split(';')
     scores = [int(score) for score in subject_scores]
     return sum(scores) / len(scores)
 
+
 def calculate_student_overall_average(student_row):
-    subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
-    averages = [calculate_course_averages(subject,student_row) for subject in subjects]
+    subjects = ['Math', 'Science', 'Foreign_Language', 'History', 'English', 'Art', 'P.E.']
+    averages = [calculate_course_averages(subject, student_row) for subject in subjects]
     return sum(averages) / len(averages)
 
-def show_student_subject_scores(student_name, subject, scores):
 
+def show_student_subject_scores(student_name, subject, scores):
     # you need students name, what subject and then what scores they have in that subject
     print("""==============================================================================
                                  MY SUBJECT SCORES                              
@@ -131,8 +141,6 @@ def show_student_subject_scores(student_name, subject, scores):
 
 
 def show_student_academic_goals(student_name, goals):
-
-
     # you will need student name, and then the goals they have
     print("""==============================================================================
                                  MY ACADEMIC GOALS                              
@@ -154,21 +162,18 @@ def show_student_academic_goals(student_name, goals):
     Return to Student Menu: press Enter
     """)
 
-  #course_averages = {}
+
+# course_averages = {}
 
 
-    #for subject in subjects:
-        #scores = student_data[subject].split(';')
-        #scores = [int(score) for score in scores]
-        #course_averages[subject] = sum(scores) / len(scores)
-    #return course_averages
-
-
+# for subject in subjects:
+# scores = student_data[subject].split(';')
+# scores = [int(score) for score in scores]
+# course_averages[subject] = sum(scores) / len(scores)
+# return course_averages
 
 
 def show_student_study_plan(student_name, study_plan):
-
-
     # you will need student name, then their studyplan
 
     print("""==============================================================================
@@ -197,8 +202,6 @@ def show_student_study_plan(student_name, study_plan):
 
 
 def show_student_performance_summary(student_name, summary):
-
-
     # you will need student name, then their performance summary
     print("""==============================================================================
                                MY PERFORMANCE SUMMARY                           
@@ -266,6 +269,6 @@ if __name__ == "__main__":
                     'Science': '60; 67; 70; 66; 72; 55; 59'
                     }
 
-    #print(calculate_course_averages('Science', student_data))
-    #show_student_course_averages(student_data)
+    # print(calculate_course_averages('Science', student_data))
+    # show_student_course_averages(student_data)
     print(calculate_student_overall_average(student_data))

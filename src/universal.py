@@ -8,6 +8,7 @@ from teacher import show_teacher_menu, show_advisor_menu
 from teacher_advisor import show_role_selection_menu
 from advisor import show_advisor_menu
 
+
 def show_login_screen():
     print(r'''
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -15,7 +16,6 @@ def show_login_screen():
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ''')
     credentials = utilities.school_sample_cred()
-
 
     while True:
         username = input('Email: ').strip()  # removes ALL whitespace
@@ -46,7 +46,7 @@ Assigned subject: {cred_master_key["Assigned_Subject"]}""")
         menu = access_level_menu.get(access_level)
 
         if menu:
-            menu(username, cred_master_key) # will show the ENTIRE dictionary woohoo
+            menu(username, cred_master_key)  # will show the ENTIRE dictionary woohoo
             break
         else:
             print('no menu used for access level')

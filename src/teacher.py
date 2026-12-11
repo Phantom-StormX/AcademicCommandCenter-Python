@@ -1,32 +1,57 @@
 # ======================
 #  * Teacher Functions *
 # ======================
-import utilities
+import universal
+
 
 def show_teacher_menu(username, user_data):
-    teacher_email = user_data.get("Email",username)
-    teacher_role = user_data.get("Access_Levels","Teacher")
+    teacher_email = user_data.get("Email", username)
+    teacher_role = user_data.get("Access_Levels", "Teacher")
     subject = user_data.get("Assigned_Subject")
-    print(f""" 
-==============================================================================
-                      ACADEMIC COMMAND CENTER - TEACHER                       
-==============================================================================
-Email: {teacher_email}
-Account Roles: {teacher_role}
-Assigned Subject: {subject}
 
-1. View Math Student Roster (100 students)
-2. View Math Schoolwide Gradebook
-3. View One Student's Math Assessment Scores
-4. View Math Performance Summary
-5. Students Below Math Threshold
-6. Change My Password
-7. Switch to Advisor Dashboard
-8. Logout
+    while True:
 
-Select an option (1-8): _ """)
+        print(f""" 
+    ==============================================================================
+                          ACADEMIC COMMAND CENTER - TEACHER                       
+    ==============================================================================
+    Email: {teacher_email}
+    Account Roles: {teacher_role}
+    Assigned Subject: {subject}
+    
+    1. View Math Student Roster (100 students)
+    2. View Math Schoolwide Gradebook
+    3. View One Student's Math Assessment Scores
+    4. View Math Performance Summary
+    5. Students Below Math Threshold
+    6. Change My Password
+    7. Switch to Advisor Dashboard
+    8. Logout
+    
+    Select an option (1-8): _ """)
 
-    teacher_menu_choice = input("Select an option(1 - 8): ")
+        teacher_menu_choice = input("Select an option(1 - 8): ")
+
+        if teacher_menu_choice == "8":
+            print('logging out...')
+            break
+        elif teacher_menu_choice == "7":
+            print(show_advisor_menu())
+        elif teacher_menu_choice == "6":
+            print(universal.show_change_password_screen())
+        elif teacher_menu_choice == "5":
+            print(show_teacher_students_below_threshold())
+        elif teacher_menu_choice == "4":
+            print(show_advisor_group_summary())
+        elif teacher_menu_choice == "3":
+            print(show_teacher_student_subject_detail())
+        elif teacher_menu_choice == "2":
+            print(show_teacher_subject_performance())
+        elif teacher_menu_choice == "1":
+            print(show_teacher_subject_roster())
+        else:
+            print(f'option {teacher_menu_choice} is not hooked up yet or invalid, try again')
+            return
 
     pass
 
@@ -267,24 +292,25 @@ Low-Subject Records: 9
 Distinct Advisees Flagged: 2
 Return to Advisor Menu: press Enter""")
 
-teacher_credential= {
-    'Access_levels': 'teacher', 'assigned_subject':'Math',
+
+teacher_credential = {
+    'Access_levels': 'teacher', 'assigned_subject': 'Math',
     'Email': 'rafael.silva@example.edu',
     'First_Name': 'Rafael',
     'Last_Name': 'Silva',
     'Password': 'rsilva6591'
 }
 
-student_data ={'Advisor_Email': 'rafael.silva@example.edu',
-            'Art': '75; 75; 73; 70; 78; 64; 84',
-            'Email': 'mateo.salazar@example.edu',
-            'English': '79; 78; 76; 78; 81; 86; 85',
-            'First_Name': 'Mateo',
-            'Foreign_Language': '77; 84; 75; 73; 75; 68; 70',
-            'Grade_Level': '10',
-            'History': '87; 74; 86; 77; 82; 74; 80',
-            'Last_Name': 'Salazar',
-            'Math': '77; 71; 75; 75; 83; 67; 62',
-            'P.E.': '71; 84; 78; 85; 73; 73; 67',
-            'Science': '60; 67; 70; 66; 72; 55; 59'
-            }
+student_data = {'Advisor_Email': 'rafael.silva@example.edu',
+                'Art': '75; 75; 73; 70; 78; 64; 84',
+                'Email': 'mateo.salazar@example.edu',
+                'English': '79; 78; 76; 78; 81; 86; 85',
+                'First_Name': 'Mateo',
+                'Foreign_Language': '77; 84; 75; 73; 75; 68; 70',
+                'Grade_Level': '10',
+                'History': '87; 74; 86; 77; 82; 74; 80',
+                'Last_Name': 'Salazar',
+                'Math': '77; 71; 75; 75; 83; 67; 62',
+                'P.E.': '71; 84; 78; 85; 73; 73; 67',
+                'Science': '60; 67; 70; 66; 72; 55; 59'
+                }
