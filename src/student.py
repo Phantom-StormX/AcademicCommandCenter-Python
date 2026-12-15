@@ -76,13 +76,13 @@ Student: David Williams
 
 Subject              |   Average | Letter
 ---------------------+-----------+--------
-Math                 |      {calculate_course_averages('Math', student_data)} | C     
-Science              |      {calculate_course_averages('Science', student_data)} | C     
-Foreign Language     |      {calculate_course_averages('Foreign_Language', student_data)} | C     
-History              |      {calculate_course_averages('History', student_data)} | C     
-English              |      {calculate_course_averages('English', student_data)} | C     
-Art                  |      {calculate_course_averages('Art', student_data)} | C     
-P.E.                 |      {calculate_course_averages('P.E.', student_data)} | C     
+Math                 |      {calculate_course_averages('Math', student_data)} | get_letter_grade(Math)    
+Science              |      {calculate_course_averages('Science', student_data)} | get_letter_grade(Science)     
+Foreign Language     |      {calculate_course_averages('Foreign_Language', student_data)} | get_letter_grade(Foreign_Language)     
+History              |      {calculate_course_averages('History', student_data)} | get_letter_grade(History)    
+English              |      {calculate_course_averages('English', student_data)} |get_letter_grade(English)     
+Art                  |      {calculate_course_averages('Art', student_data)} | get_letter_grade(Art)    
+P.E.                 |      {calculate_course_averages('P.E.', student_data)} | get_letter_grade(P.E.)   
 
 
 Overall Average: 75.8 (C)
@@ -90,6 +90,18 @@ Course Average = Mean of S1 through S7.
 Return to Student Menu: press Enter
 """)
 
+
+def get_letter_grade(average):
+    if average >= 90:
+        return"A"
+    elif average>=80:
+        return"B"
+    elif 70 <= average:
+        return "C"
+    elif average >= 60:
+        return "D"
+    else:
+        return "F"
 
 def calculate_course_averages(subject, student_data):
 
@@ -100,14 +112,16 @@ def calculate_course_averages(subject, student_data):
     return sum(scores) / len(scores)
 
 def calculate_student_overall_average(student_row):
+
     subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
+
     averages = [calculate_course_averages(subject,student_row) for subject in subjects]
     return sum(averages) / len(averages)
 
 def show_student_subject_scores(student_name, subject, scores):
-
-    # you need students name, what subject and then what scores they have in that subject
-    print("""==============================================================================
+    print(f'''
+    Welcome, {student_name} | {subject} , score ''')
+    print(f"""==============================================================================
                                  MY SUBJECT SCORES                              
     ==============================================================================
     Choose a subject: Math
@@ -196,8 +210,17 @@ def show_student_study_plan(student_name, study_plan):
     """)
 
 
-def show_student_performance_summary(student_name, summary):
+def show_student_performance_summary(student_row):
+    subjects = ['Math','Science','Foreign_Language','History','English','Art','P.E.']
+    for subject in subjects:
+        calculate_course_averages(subject, student_data)
+        calculate_course_averages=max[calculate_student_overall_average(subjects)]
 
+    # highest_subject = max(summary,calculate_student_overall_average(subjects))
+    #
+    # lowest_subject = min(summary,calculate_student_overall_average(student_data))
+    #     [course for course, grade in subject if grade < 70]
+    # courses_below_70 = len( <= 70)
 
     # you will need student name, then their performance summary
     print("""==============================================================================
@@ -214,6 +237,9 @@ def show_student_performance_summary(student_name, summary):
     This is a snapshot, not a time-series progress chart.
     Return to Student Menu: press Enter
     """)
+
+
+
 
 
 if __name__ == "__main__":
@@ -266,6 +292,7 @@ if __name__ == "__main__":
                     'Science': '60; 67; 70; 66; 72; 55; 59'
                     }
 
-    #print(calculate_course_averages('Science', student_data))
-    #show_student_course_averages(student_data)
-    print(calculate_student_overall_average(student_data))
+    # print(calculate_course_averages('Science', student_data))
+    # show_student_course_averages(student_data)
+    # print(calculate_student_overall_average(student_data))
+    show_student_performance_summary(student_data)
