@@ -2,27 +2,32 @@
 #   * Advisor functions *
 # ===========================
 
-import universal
+# ======================
+#     *  Advisor  *
+# ======================
 
 def show_advisor_menu(advis_username, advis_user_data):
     advisor_email = advis_user_data.get("Email", advis_username)
     advisor_role = advis_user_data.get("Access_Levels", "Advisor")
-    while True:
-        print(f"""
-    ==============================================================================
-                           ACADEMIC COMMAND CENTER - ADVISOR                        
-    ==============================================================================
-        Email: {advisor_email}
-        Access level: {advisor_role}
-    
-    1. My Advisee Roster
-    2. One Advisee's Course Averages
-    3. Advisory Group Performance
-    4. Advisees Needing Academic Support
-    5. Change My Password
-    6. Logout
-    
-    Select an option (1-6): _""")
+
+    print("""
+==============================================================================
+                       ACADEMIC COMMAND CENTER - ADMIN                        
+==============================================================================""")
+    print(f"Email: {advisor_email}")
+    print(f"Access level: {advisor_role}")
+    print("""
+1. View All Students
+2. View One Student's Complete Record
+3. Grade-Level Overview
+4. Schoolwide Subject Performance
+5. Advisor Group Performance
+6. Students With Course Average Below 70
+7. Compare Subjects and Assigned Teachers
+8. View Schoolwide Subject Owners
+9. Change My Password
+10. Logout""")
+    admin_menu_choice = input("Select an option(1 - 10): ")
 
         advisor_menu_choice = input("Select an option (1-10): ")
         if advisor_menu_choice == "6":

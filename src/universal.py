@@ -2,20 +2,20 @@
 #   * Universal functions *
 # ===========================
 import utilities
-from admin import show_admin_menu
-from student import show_student_menu
-from teacher import show_teacher_menu, show_advisor_menu
-from teacher_advisor import show_role_selection_menu
-from advisor import show_advisor_menu
+import admin
+import student
+import teacher
+import teacher_advisor
+import advisor
 
-
-def show_login_screen():
+def show_login_screen(student_directory):
     print(r'''
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~               ACADEMIC COMMAND CENTER - LOGIN                   ~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ''')
     credentials = utilities.school_sample_cred()
+
 
     while True:
         username = input('Email: ').strip()  # removes ALL whitespace
@@ -37,16 +37,16 @@ Assigned subject: {cred_master_key["Assigned_Subject"]}""")
 
         access_level = cred_master_key["Access_Levels"].strip().lower()
         access_level_menu = {
-            "student": show_student_menu,
-            "teacher": show_teacher_menu,
-            "teacher; advisor": show_role_selection_menu,
-            "advisor": show_advisor_menu,
-            "admin": show_admin_menu
+            "student": student.show_student_menu,
+            "teacher": teacher.show_teacher_menu,
+            "teacher; advisor": teacher_advisor.show_role_selection_menu,
+            "advisor": advisor.show_advisor_menu,
+            "admin": admin.show_admin_menu
         }
         menu = access_level_menu.get(access_level)
 
         if menu:
-            menu(username, cred_master_key)  # will show the ENTIRE dictionary woohoo
+            menu(username, cred_master_key, student_directory) # will show the ENTIRE dictionary woohoo
             break
         else:
             print('no menu used for access level')
