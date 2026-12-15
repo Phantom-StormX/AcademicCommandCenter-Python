@@ -11,6 +11,8 @@ Start with these project resources:
 READ and WRITE only your copies inside working_data/.
 """
 import universal
+import utilities
+import teacher
 
 
 def main():
