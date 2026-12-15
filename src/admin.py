@@ -1,33 +1,57 @@
-import utilities
-
-
 # ======================
 #     *  Admin  *
 # ======================
+import utilities
+import universal
+
+
 def show_admin_menu(admin_username, admin_user_data):
     admin_email = admin_user_data.get("Email", admin_username)
     admin_role = admin_user_data.get("Access_Levels", "Admin")
-
-    print(f"""
-==============================================================================
-                       ACADEMIC COMMAND CENTER - ADMIN                        
-==============================================================================
-Email: {admin_email}
-Access Level: {admin_role}
-
-1. View All Students
-2. View One Student's Complete Record
-3. Grade-Level Overview
-4. Schoolwide Subject Performance
-5. Advisor Group Performance
-6. Students With Course Average Below 70
-7. Compare Subjects and Assigned Teachers
-8. View Schoolwide Subject Owners
-9. Change My Password
-10. Logout
-""")
-admin_option = input("Select an option (1-10): ")
-
+    while True:
+        print(f"""
+    ==============================================================================
+                           ACADEMIC COMMAND CENTER - ADMIN                        
+    ==============================================================================
+    Email: {admin_email}
+    Access Level: {admin_role}
+    
+    1. View All Students
+    2. View One Student's Complete Record
+    3. Grade-Level Overview
+    4. Schoolwide Subject Performance
+    5. Advisor Group Performance
+    6. Students With Course Average Below 70
+    7. Compare Subjects and Assigned Teachers
+    8. View Schoolwide Subject Owners
+    9. Change My Password
+    10. Logout
+    """)
+        admin_menu_choice = input("Select an option (1-10): ")
+        if admin_menu_choice == "10":
+            print('logging out...')
+            break
+        elif admin_menu_choice == "9":
+            print(universal.show_change_password_screen())
+        elif admin_menu_choice == "8":
+            print()
+        elif admin_menu_choice == "7":
+            print()
+        elif admin_menu_choice == "6":
+            print()
+        elif admin_menu_choice == "5":
+            print()
+        elif admin_menu_choice == "4":
+            print()
+        elif admin_menu_choice == "3":
+            print()
+        elif admin_menu_choice == "2":
+            print()
+        elif admin_menu_choice == "1":
+            print()
+        else:
+            print(f'option {admin_menu_choice} is not hooked up yet or invalid, try again')
+            return
 
     # need admins name, access level, then a list of what they need
 

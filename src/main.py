@@ -12,12 +12,12 @@ Start with these project resources:
 
 READ and WRITE only your copies inside working_data/.
 """
+import universal
 
 
-def main(student_directory):
-    universal.show_login_screen(student_directory)
+def main():
+    universal.show_login_screen()
 
 
 if __name__ == "__main__":
-    student_directory = utilities.school_sample_100()
-    main(student_directory)
+    main()
