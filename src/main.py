@@ -1,3 +1,5 @@
+import utilities
+import universal
 """Academic Command Center — Python final project starter.
 
 This is intentionally NOT a finished application. Write your own functions,
@@ -10,12 +12,12 @@ Start with these project resources:
 
 READ and WRITE only your copies inside working_data/.
 """
-import universal
 
 
-def main():
-    universal.show_login_screen()
+def main(student_directory):
+    universal.show_login_screen(student_directory)
 
 
 if __name__ == "__main__":
-    main()
+    student_directory = utilities.school_sample_100()
+    main(student_directory)
