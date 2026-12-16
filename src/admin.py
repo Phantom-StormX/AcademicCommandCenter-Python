@@ -1,34 +1,57 @@
-import utilities
-
-
 # ======================
 #     *  Admin  *
 # ======================
+import utilities
+import universal
+
+
 def show_admin_menu(admin_username, admin_user_data):
     admin_email = admin_user_data.get("Email", admin_username)
     admin_role = admin_user_data.get("Access_Levels", "Admin")
-    advisor_email = admin_user_data.get("Email", admin_email)
-
-    print(f"""
-==============================================================================
-                       ACADEMIC COMMAND CENTER - ADMIN                        
-==============================================================================
-Email: {admin_email}
-Access Level: {admin_role}
-
-1. View All Students
-2. View One Student's Complete Record
-3. Grade-Level Overview
-4. Schoolwide Subject Performance
-5. Advisor Group Performance
-6. Students With Course Average Below 70
-7. Compare Subjects and Assigned Teachers
-8. View Schoolwide Subject Owners
-9. Change My Password
-10. Logout
-""")
-admin_option = input("Select an option (1-10): ")
-
+    while True:
+        print(f"""
+    ==============================================================================
+                           ACADEMIC COMMAND CENTER - ADMIN                        
+    ==============================================================================
+    Email: {admin_email}
+    Access Level: {admin_role}
+    
+    1. View All Students
+    2. View One Student's Complete Record
+    3. Grade-Level Overview
+    4. Schoolwide Subject Performance
+    5. Advisor Group Performance
+    6. Students With Course Average Below 70
+    7. Compare Subjects and Assigned Teachers
+    8. View Schoolwide Subject Owners
+    9. Change My Password
+    10. Logout
+    """)
+        admin_menu_choice = input("Select an option (1-10): ")
+        if admin_menu_choice == "10":
+            print('logging out...')
+            break
+        elif admin_menu_choice == "9":
+            print(universal.show_change_password_screen())
+        elif admin_menu_choice == "8":
+            print()
+        elif admin_menu_choice == "7":
+            print()
+        elif admin_menu_choice == "6":
+            print()
+        elif admin_menu_choice == "5":
+            print()
+        elif admin_menu_choice == "4":
+            print()
+        elif admin_menu_choice == "3":
+            print()
+        elif admin_menu_choice == "2":
+            print()
+        elif admin_menu_choice == "1":
+            print()
+        else:
+            print(f'option {admin_menu_choice} is not hooked up yet or invalid, try again')
+            return
 
     # need admins name, access level, then a list of what they need
 
@@ -64,6 +87,8 @@ Addison Bell          |    12 | elena.davis@example.edu       |    87.7
 Aaron Brooks          |     9 | isabel.alvarez@example.edu    |    74.1
 Ava Brooks            |    11 | mei.chen@example.edu          |    96.2
 Daniel Brown          |     9 | caleb.jenkins@example.edu     |    84.8
+
+Next (N) | Previous (P) | Back (B): _
 """
     # shows literally all the students names emails and overall score
 

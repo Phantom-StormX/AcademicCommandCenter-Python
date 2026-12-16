@@ -1,3 +1,5 @@
+import utilities
+import universal
 """Academic Command Center — Python final project starter.
 
 This is intentionally NOT a finished application. Write your own functions,
@@ -10,7 +12,9 @@ Start with these project resources:
 
 READ and WRITE only your copies inside working_data/.
 """
-
+import universal
+import utilities
+import teacher
 
 
 def main():
